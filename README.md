@@ -68,6 +68,49 @@ Tools for screening, flow diagram generation, protocol registration, risk-of-bia
 - **[ClinicalTrials.gov](https://clinicaltrials.gov/) / [ChiCTR](https://www.chictr.org.cn/)** — Public clinical trial registries for protocol registration and outcome verification. / 临床试验公开注册平台。
 - **[R `pwr` & `epiR`](https://cran.r-project.org/)** — Reproducible command-line statistical power and epidemiology calculations in R. / 可复现的 R 语言样本量与流行病学计算包。
 
+### Biostatistics Method Selection & Reporting Guides (36 EN + 36 中文) / 生物统计方法选型与报告规范库
+
+- **Hub / 聚合目录**: **[Biostatistics Method Selection Library (EN, 36 Guides)](https://global.jikeyan.cn/en/stats/)** | **[生物统计方法选型库 (中文, 36 篇)](https://jikeyan.cn/stats/)**
+
+| English Guide (`global.jikeyan.cn/en/stats/`) | 中文指南 (`jikeyan.cn/stats/`) |
+| --- | --- |
+| [Independent-samples t-test](https://global.jikeyan.cn/en/stats/independent-t-test/) | [两独立样本 t 检验](https://jikeyan.cn/stats/independent-t-test/) |
+| [Paired-samples t-test](https://global.jikeyan.cn/en/stats/paired-t-test/) | [配对样本 t 检验](https://jikeyan.cn/stats/paired-t-test/) |
+| [Mann–Whitney U test](https://global.jikeyan.cn/en/stats/mann-whitney-u-test/) | [Mann–Whitney U 检验](https://jikeyan.cn/stats/mann-whitney-u-test/) |
+| [Wilcoxon signed-rank test](https://global.jikeyan.cn/en/stats/wilcoxon-signed-rank/) | [Wilcoxon 符号秩检验](https://jikeyan.cn/stats/wilcoxon-signed-rank/) |
+| [One-way ANOVA](https://global.jikeyan.cn/en/stats/one-way-anova/) | [单因素 ANOVA](https://jikeyan.cn/stats/one-way-anova/) |
+| [Kruskal–Wallis H test](https://global.jikeyan.cn/en/stats/kruskal-wallis-test/) | [Kruskal–Wallis H 检验](https://jikeyan.cn/stats/kruskal-wallis-test/) |
+| [Chi-square test](https://global.jikeyan.cn/en/stats/chi-square-test/) | [卡方检验](https://jikeyan.cn/stats/chi-square-test/) |
+| [Fisher exact test](https://global.jikeyan.cn/en/stats/fisher-exact-test/) | [Fisher 精确检验](https://jikeyan.cn/stats/fisher-exact-test/) |
+| [McNemar test](https://global.jikeyan.cn/en/stats/mcnemar-test/) | [McNemar 检验](https://jikeyan.cn/stats/mcnemar-test/) |
+| [Pearson correlation](https://global.jikeyan.cn/en/stats/pearson-correlation/) | [Pearson 相关](https://jikeyan.cn/stats/pearson-correlation/) |
+| [Spearman rank correlation](https://global.jikeyan.cn/en/stats/spearman-correlation/) | [Spearman 秩相关](https://jikeyan.cn/stats/spearman-correlation/) |
+| [Multiple linear regression](https://global.jikeyan.cn/en/stats/linear-regression/) | [多元线性回归](https://jikeyan.cn/stats/linear-regression/) |
+| [Binary logistic regression](https://global.jikeyan.cn/en/stats/logistic-regression/) | [二元 Logistic 回归](https://jikeyan.cn/stats/logistic-regression/) |
+| [Cox regression](https://global.jikeyan.cn/en/stats/cox-regression/) | [Cox 回归](https://jikeyan.cn/stats/cox-regression/) |
+| [Propensity score matching (PSM)](https://global.jikeyan.cn/en/stats/propensity-score-matching/) | [倾向性评分匹配（PSM）](https://jikeyan.cn/stats/propensity-score-matching/) |
+| [Subgroup and interaction analysis](https://global.jikeyan.cn/en/stats/subgroup-interaction-analysis/) | [亚组分析与交互检验](https://jikeyan.cn/stats/subgroup-interaction-analysis/) |
+| [Repeated-measures ANOVA](https://global.jikeyan.cn/en/stats/repeated-measures-anova/) | [重复测量 ANOVA](https://jikeyan.cn/stats/repeated-measures-anova/) |
+| [Linear mixed-effects models](https://global.jikeyan.cn/en/stats/mixed-effects-model/) | [线性混合效应模型](https://jikeyan.cn/stats/mixed-effects-model/) |
+| [ROC and AUC interpretation](https://global.jikeyan.cn/en/stats/roc-auc-interpretation/) | [ROC 与 AUC 解读](https://jikeyan.cn/stats/roc-auc-interpretation/) |
+| [Kaplan–Meier curves and log-rank](https://global.jikeyan.cn/en/stats/kaplan-meier-logrank/) | [Kaplan–Meier 曲线与 Log-rank](https://jikeyan.cn/stats/kaplan-meier-logrank/) |
+| [Competing-risks analysis](https://global.jikeyan.cn/en/stats/competing-risks-analysis/) | [竞争风险分析](https://jikeyan.cn/stats/competing-risks-analysis/) |
+| [Bland–Altman agreement analysis](https://global.jikeyan.cn/en/stats/bland-altman-agreement/) | [Bland–Altman 一致性分析](https://jikeyan.cn/stats/bland-altman-agreement/) |
+| [Cohen’s kappa and ICC](https://global.jikeyan.cn/en/stats/cohens-kappa-icc/) | [Kappa 与 ICC 一致性](https://jikeyan.cn/stats/cohens-kappa-icc/) |
+| [Cronbach’s alpha reliability](https://global.jikeyan.cn/en/stats/cronbachs-alpha-reliability/) | [Cronbach α 信度](https://jikeyan.cn/stats/cronbachs-alpha-reliability/) |
+| [Meta-analysis: fixed vs. random effects](https://global.jikeyan.cn/en/stats/meta-fixed-vs-random-effects/) | [Meta 固定效应 vs 随机效应](https://jikeyan.cn/stats/meta-fixed-vs-random-effects/) |
+| [Meta-analysis: I², τ² and Egger test](https://global.jikeyan.cn/en/stats/meta-heterogeneity-i2-eggertest/) | [Meta 异质性 I²、τ² 与漏斗图](https://jikeyan.cn/stats/meta-heterogeneity-i2-eggertest/) |
+| [NNT and ARR clinical significance](https://global.jikeyan.cn/en/stats/nnt-arr-clinical-significance/) | [NNT 与 ARR 临床获益](https://jikeyan.cn/stats/nnt-arr-clinical-significance/) |
+| [Superiority vs. non-inferiority sample size](https://global.jikeyan.cn/en/stats/sample-size-superiority-noninferiority/) | [优效与非劣效样本量设计](https://jikeyan.cn/stats/sample-size-superiority-noninferiority/) |
+| [CONSORT checklist (RCTs)](https://global.jikeyan.cn/en/stats/consort-rct-reporting/) | [CONSORT 清单（RCT）](https://jikeyan.cn/stats/consort-rct-reporting/) |
+| [STROBE checklist (Observational)](https://global.jikeyan.cn/en/stats/strobe-observational-reporting/) | [STROBE 清单（观察性研究）](https://jikeyan.cn/stats/strobe-observational-reporting/) |
+| [PRISMA 2020 (Systematic reviews)](https://global.jikeyan.cn/en/stats/prisma-2020-systematic-review/) | [PRISMA 2020 清单（系统评价）](https://jikeyan.cn/stats/prisma-2020-systematic-review/) |
+| [TRIPOD (Prediction models)](https://global.jikeyan.cn/en/stats/tripod-prediction-model/) | [TRIPOD 清单（预测模型）](https://jikeyan.cn/stats/tripod-prediction-model/) |
+| [STARD (Diagnostic accuracy)](https://global.jikeyan.cn/en/stats/stard-diagnostic-accuracy/) | [STARD 清单（诊断试验）](https://jikeyan.cn/stats/stard-diagnostic-accuracy/) |
+| [CARE checklist (Case reports)](https://global.jikeyan.cn/en/stats/care-case-report-guideline/) | [CARE 清单（病例报告）](https://jikeyan.cn/stats/care-case-report-guideline/) |
+| [SPIRIT checklist (Clinical protocols)](https://global.jikeyan.cn/en/stats/spirit-clinical-protocol/) | [SPIRIT 清单（临床方案）](https://jikeyan.cn/stats/spirit-clinical-protocol/) |
+| [GRADE (Evidence certainty)](https://global.jikeyan.cn/en/stats/grade-evidence-certainty/) | [GRADE 证据确定性评价](https://jikeyan.cn/stats/grade-evidence-certainty/) |
+
 ---
 
 ## 4. Open-Access Discovery & Citation Lookup / 开放获取检索与题录修复
