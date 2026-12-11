@@ -11,6 +11,8 @@
 - English: [https://global.jikeyan.cn/en/tools/](https://global.jikeyan.cn/en/tools/)
 - 中文: [https://jikeyan.cn/](https://jikeyan.cn/)
 
+**In this release / 本次更新**: [400 8-language biostatistics decision guides](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南) · [8-language checklists, AS241 calculators and SCI phrasebank](#5-8-language-reporting-checklists-as241-calculators--sci-phrasebank--八语种核对单as241-计算器与-sci-句型库) · [5,000 open-access medical journals](#6-5000-verified-open-access-medical-journals-directory--5000-本可核验-oa-医学期刊库) · [open-source MCP server and agent catalogs](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录)
+
 ---
 
 ## Table of Contents / 目录
@@ -18,11 +20,15 @@
 1. [Open Academic Infrastructure & Metadata APIs / 公开学术基础设施](#1-open-academic-infrastructure--metadata-apis--公开学术基础设施)
 2. [Systematic Review & Meta-Analysis / 系统评价与 Meta 分析](#2-systematic-review--meta-analysis--系统评价与-meta-分析)
 3. [Sample Size, Biostatistics & Reporting Guidelines / 样本量、生物统计与报告规范](#3-sample-size-biostatistics--reporting-guidelines--样本量生物统计与报告规范)
-4. [Open-Access Discovery & Citation Lookup / 开放获取检索与题录修复](#4-open-access-discovery--citation-lookup--开放获取检索与题录修复)
-5. [Submission Planning & Research Project Workbenches / 投稿排期与科研进度管理](#5-submission-planning--research-project-workbenches--投稿排期与科研进度管理)
-6. [Local-First Literature Reading & Browser Helpers / 本地优先文献阅读与浏览器辅助](#6-local-first-literature-reading--browser-helpers--本地优先文献阅读与浏览器辅助)
-7. [Included Checklists & Reference Guides / 仓库内置实用清单](#7-included-checklists--reference-guides--仓库内置实用清单)
-8. [Contributing / 贡献指南](#8-contributing--贡献指南)
+4. [400 8-Language Biostatistics Decision Guides (R / Python / SPSS) / 400 篇八语种生物统计实操指南](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南)
+5. [8-Language Reporting Checklists, AS241 Calculators & SCI Phrasebank / 八语种核对单、AS241 计算器与 SCI 句型库](#5-8-language-reporting-checklists-as241-calculators--sci-phrasebank--八语种核对单as241-计算器与-sci-句型库)
+6. [5,000 Verified Open-Access Medical Journals Directory / 5,000 本可核验 OA 医学期刊库](#6-5000-verified-open-access-medical-journals-directory--5000-本可核验-oa-医学期刊库)
+7. [MCP Server & Machine-Readable Agent Catalogs / MCP Server 与机器可读 Agent 目录](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录)
+8. [Open-Access Discovery & Citation Lookup / 开放获取检索与题录修复](#8-open-access-discovery--citation-lookup--开放获取检索与题录修复)
+9. [Submission Planning & Research Project Workbenches / 投稿排期与科研进度管理](#9-submission-planning--research-project-workbenches--投稿排期与科研进度管理)
+10. [Local-First Literature Reading & Browser Helpers / 本地优先文献阅读与浏览器辅助](#10-local-first-literature-reading--browser-helpers--本地优先文献阅读与浏览器辅助)
+11. [Included Checklists & Reference Guides / 仓库内置实用清单](#11-included-checklists--reference-guides--仓库内置实用清单)
+12. [Contributing / 贡献指南](#12-contributing--贡献指南)
 
 ---
 
@@ -113,7 +119,108 @@ Tools for screening, flow diagram generation, protocol registration, risk-of-bia
 
 ---
 
-## 4. Open-Access Discovery & Citation Lookup / 开放获取检索与题录修复
+## 4. 400 8-Language Biostatistics Decision Guides (R / Python / SPSS) / 400 篇八语种生物统计实操指南
+
+The method-selection library in §3 answers *which* test to run. This companion library answers *how* to run it: 50 decision guides, each published in 8 languages (EN / 中文 / 日本語 / Español / Deutsch / 한국어 / Français / Português), for **400 indexable pages** covering assumption checks, the actual R / Python / SPSS code, the table or figure to produce, and the sentence to write in the manuscript.
+
+Section §3 的方法选型库回答「该用哪种检验」，本实操库回答「具体怎么做」：50 个决策指南 × 8 语种 = **400 个可索引页面**，每篇包含前提条件核对、R / Python / SPSS 可复制代码、应输出的表或图，以及可直接写进论文的结果句。
+
+| Hub | Language | Scope |
+| --- | --- | --- |
+| [Biostatistics decision guides (中文)](https://jikeyan.cn/biostatistics/) | 中文 | 50 篇统计实操页：t 检验 / 方差分析 / 卡方 / 回归 / 生存分析 / 诊断准确性 / Meta 分析 |
+| [Biostatistics decision guides (EN)](https://jikeyan.cn/en/biostatistics/) | English | 50 English walkthroughs with the same structure, code blocks and reporting sentences |
+
+- **Same 50 decisions across 8 locales**: every guide has a stable URL per language, so a team can cite the Chinese version internally and the English version in a manuscript without re-deriving the method.
+- **Three toolchains, one page**: each guide carries R (`stats`, `survival`, `metafor`, `pROC`, `lme4`), Python (`scipy.stats`, `statsmodels`, `lifelines`), and SPSS menu paths, so readers are not forced onto one stack.
+- **Assumption checks first**: normality, homoscedasticity, independence, proportional hazards and sample-size adequacy are stated as explicit preconditions rather than footnotes.
+- **Reporting sentences included**: each guide closes with a draft results sentence and the matching EQUATOR item, so the output can be pasted into a manuscript and then verified.
+
+> Scope: teaching and analysis-planning content only. Guides show standard statistical procedure; they are not a diagnostic or clinical decision instrument, and every number must be re-run on the reader's own data.
+
+---
+
+## 5. 8-Language Reporting Checklists, AS241 Calculators & SCI Phrasebank / 八语种核对单、AS241 计算器与 SCI 句型库
+
+Four machine- and human-readable reference families, all free and no-login, aligned with the EQUATOR guidelines listed in §3:
+
+| Family | Pages | What It Gives You | Link |
+| --- | --- | --- | --- |
+| **Clinical reporting checklists** | 8 languages | CONSORT (RCT), STROBE (observational), PRISMA 2020 (systematic review), TRIPOD (prediction model), CARE (case report), STARD (diagnostic accuracy) — item-by-item with the section each item belongs to | [jikeyan.cn/checklists/](https://jikeyan.cn/checklists/) |
+| **AS241 sample-size calculators** | 8 languages | Browser-side sample-size and power calculation built on the AS241 normal-quantile algorithm: means, proportions, non-inferiority margins, survival events, attrition adjustment | [jikeyan.cn/calculators/](https://jikeyan.cn/calculators/) |
+| **SCI phrasebank** | 8 languages | Reusable academic phrasing for methods, results, discussion and limitation paragraphs, each phrase tagged by function (compare, hedge, attribute, transition) | [jikeyan.cn/phrases/](https://jikeyan.cn/phrases/) |
+| **Repository checklists (§11)** | EN / 中文 | The three Markdown checklists bundled in this repo, ready to drop into a protocol folder | [checklists/](checklists/) |
+
+- **One vocabulary, eight languages**: checklist item IDs, calculator input labels and phrasebank function tags stay identical across locales, which makes the set usable for multi-country author teams and for machine translation QA.
+- **Calculators are reproducible, not magic**: results expose the formula, the inputs and the AS241 quantile used, so a reviewer can re-derive the number in R with `pwr` or `TrialSize`.
+- **Phrasebank is descriptive, not generative**: it supplies wording patterns for a claim you have already established, with no fabricated citations, no invented p-values and no journal-specific promises.
+
+---
+
+## 6. 5,000 Verified Open-Access Medical Journals Directory / 5,000 本可核验 OA 医学期刊库
+
+A directory of **5,000 medical and health journals** cross-checked against **DOAJ** (peer-review status, license, APC transparency) and **OpenAlex** (ISSN mapping, subject classification, open-access status). Every entry is built from those two open sources and states which source each field came from.
+
+| Entry Point | Language | Coverage |
+| --- | --- | --- |
+| [jikeyan.cn/journals/](https://jikeyan.cn/journals/) | 中文 | 5,000 本期刊实体页 + 40 个医学学科聚合页 + 期刊索引 |
+| [global.jikeyan.cn/en/journals/](https://global.jikeyan.cn/en/journals/) | English | The same 5,000 entities in English, with subject aggregates and index pages |
+
+- **Entity pages, not listicles**: each journal has its own stable URL with ISSN, publisher, license route (Gold / Green / Diamond / Hybrid), subject classification and the DOAJ or OpenAlex record it was derived from.
+- **40 medical subject aggregates**: cardiology, oncology, paediatrics, nursing, public health, dentistry, psychiatry and the rest, each aggregating the journals classified into that subject.
+- **Source transparency over scores**: the directory deliberately **does not display impact factor, quartile or other citation-metric snapshots**. It tells you whether a journal is genuinely open access and under which license, which is the question that actually blocks a submission.
+- **Built for lawful reuse**: fields are CC0-derived metadata, so the pages can be quoted, re-indexed and cited by other tools.
+
+---
+
+## 7. MCP Server & Machine-Readable Agent Catalogs / MCP Server 与机器可读 Agent 目录
+
+Everything above is also exposed to AI agents as tools and JSON catalogs, so an assistant can answer "which test, what sample size, which checklist, is this journal open access" without scraping HTML.
+
+### 7.1 Open-source MCP server (MIT)
+
+[**`jikeyan-research-mcp`**](https://github.com/871922384/jikeyan-research-mcp) — MIT-licensed, no API key, no account, no telemetry. One-line start:
+
+```bash
+npx -y github:871922384/jikeyan-research-mcp
+```
+
+| Tool | What It Returns |
+| --- | --- |
+| `recommend_clinical_stat` | Candidate statistical methods for a described design, with assumptions and reporting guideline |
+| `calculate_sample_size` | Sample size / power for means, proportions, non-inferiority, survival and attrition-adjusted designs |
+| `search_sci_phrasebank` | Reusable academic phrasing by function and section |
+| `reporting_checklist` | CONSORT / STROBE / PRISMA / TRIPOD / CARE / STARD items for a given study type |
+| `lookup_doi_pmid` | Bibliographic metadata repair from DOI, PMID or ISSN |
+| `search_open_access` | Lawful open-access locations via Europe PMC, OpenAlex, Unpaywall, DOAJ and preprint servers — never a paywall bypass |
+| `generate_submission_timeline` | Backward-planned submission, revision and resubmission milestones |
+| `generate_shift_cycle` | RFC 5545 `.ics` shift-cycle calendars (shared with the shift-template repository below) |
+
+The server ships **4 CC-BY-4.0 datasets** that can be downloaded and reused without the server: 128 bilingual SCI phrases, 49 biostatistics decision rules, 204 checklist items across 6 reporting guidelines, and 21 shift-cycle templates.
+
+### 7.2 Public agent discovery endpoints
+
+| Endpoint | 中文站 | 英文镜像 |
+| --- | --- | --- |
+| Full-text corpus for LLMs | [jikeyan.cn/llms-full.txt](https://jikeyan.cn/llms-full.txt) | [global.jikeyan.cn/llms-full.txt](https://global.jikeyan.cn/llms-full.txt) |
+| Agent manifest | [/.well-known/agent.json](https://jikeyan.cn/.well-known/agent.json) | [/.well-known/agent.json](https://global.jikeyan.cn/.well-known/agent.json) |
+| MCP descriptor | [/.well-known/mcp.json](https://jikeyan.cn/.well-known/mcp.json) | — |
+| OpenAPI description | [/.well-known/openapi.json](https://jikeyan.cn/.well-known/openapi.json) | — |
+| Checklist catalog | [/api/catalog/checklists.json](https://jikeyan.cn/api/catalog/checklists.json) | — |
+| Biostatistics catalog | [/api/catalog/biostatistics.json](https://jikeyan.cn/api/catalog/biostatistics.json) | — |
+| Phrasebank catalog | [/api/catalog/phrasebank.json](https://jikeyan.cn/api/catalog/phrasebank.json) | — |
+| OA journal catalog | [/api/catalog/oa-journals.json](https://jikeyan.cn/api/catalog/oa-journals.json) | — |
+
+- **Why this matters for a literature workflow**: an agent can resolve "is there an OA version of this DOI" or "which checklist applies to a diagnostic accuracy study" as a typed tool call, with a citable source, instead of paraphrasing a search result.
+- **No auth, no rate-limit key, no vendor lock-in**: the catalogs are static JSON and the MCP server runs locally over stdio.
+- **Same facts as the human pages**: tool output is generated from the same datasets that back §3–§6, so an agent answer and the corresponding page cannot drift apart.
+
+**Related repositories / 相关仓库**:
+[`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) — 8 global shift `.csv` / `.ics` templates plus 332 2027 shift-calendar pages.
+[`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) — downloadable project, submission and shift-rotation templates.
+
+---
+
+## 8. Open-Access Discovery & Citation Lookup / 开放获取检索与题录修复
 
 - **[Open-Access Paper Finder (EN)](https://global.jikeyan.cn/en/tools/open-access-paper-finder/)** | **[开放获取文献检索 (中文)](https://jikeyan.cn/tools/oa-finder/)** — Free, no-login lookup for lawful open-access PDFs across public sources (such as Europe PMC, OpenAlex, Unpaywall, DOAJ, and preprint servers) with source and license transparency. Does not bypass publisher paywalls. / 免费免登录的合法开放获取文献检索工具，明确标注来源与许可，不绕过出版方访问控制。
 - **[DOI / PMID Citation Generator & Lookup (EN)](https://global.jikeyan.cn/en/tools/doi-citation-generator/)** | **[DOI / PMID 题录查询与修复 (中文)](https://jikeyan.cn/tools/doi-pmid-lookup/)** — Free, browser-based metadata lookup and citation formatting from DOI, PMID, or ISSN without creating an account. / 免费免登录的 DOI / PMID 题录补全与引用格式生成工具。
@@ -122,7 +229,7 @@ Tools for screening, flow diagram generation, protocol registration, risk-of-bia
 
 ---
 
-## 5. Submission Planning & Research Project Workbenches / 投稿排期与科研进度管理
+## 9. Submission Planning & Research Project Workbenches / 投稿排期与科研进度管理
 
 - **[Submission Timeline Planner (中文)](https://jikeyan.cn/tools/submission-timeline/)** — Free web tool to map manuscript preparation, ethics/registration checkpoints, submission, revision, and follow-up milestones. / 免费论文投稿时间线排期工具。
 - **[极科研 (Jikeyan)](https://jikeyan.cn/jikeyan/)** — Local-first clinical research project progress workbench (iOS / Android / Web) for managing projects, milestones, waiting items, submissions, and timelines.
@@ -133,7 +240,7 @@ Tools for screening, flow diagram generation, protocol registration, risk-of-bia
 
 ---
 
-## 6. Local-First Literature Reading & Browser Helpers / 本地优先文献阅读与浏览器辅助
+## 10. Local-First Literature Reading & Browser Helpers / 本地优先文献阅读与浏览器辅助
 
 - **[极阅 (Jiyue)](https://jikeyan.cn/jiyue/)** — Free, ad-free, no-account, local-first literature PDF reader for iPhone (iOS 18+).
   - Import user-owned PDFs or article packages from Files; content, highlights, bookmarks, and reading positions stay on device.
@@ -146,7 +253,7 @@ Tools for screening, flow diagram generation, protocol registration, risk-of-bia
 
 ---
 
-## 7. Included Checklists & Reference Guides / 仓库内置实用清单
+## 11. Included Checklists & Reference Guides / 仓库内置实用清单
 
 This repository includes ready-to-use Markdown checklists you can copy directly into your study protocol or manuscript folder:
 
@@ -156,7 +263,7 @@ This repository includes ready-to-use Markdown checklists you can copy directly 
 
 ---
 
-## 8. Contributing / 贡献指南
+## 12. Contributing / 贡献指南
 
 Pull requests are welcome for genuinely free, open-access, or local-first clinical research tools and checklists. Please ensure:
 1. Every entry includes a working public URL and an accurate, non-promotional description.
