@@ -11,7 +11,7 @@
 - English: [https://global.jikeyan.cn/en/tools/](https://global.jikeyan.cn/en/tools/)
 - 中文: [https://jikeyan.cn/](https://jikeyan.cn/)
 
-**In this release / 本次更新**: [MCP v1.2.0: 12 tools + 8 CC-BY-4.0 datasets](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录) · [7,500 verified OA medical journals](#6-7500-verified-open-access-medical-journals-directory--7500-本可核验-oa-医学期刊库) · [968-page 8-language biostatistics glossary](#120-term-8-language-biostatistics-glossary-968-pages--120-术语八语种生物统计术语库968-页) · [400 8-language biostatistics decision guides](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南)
+**In this release / 本次更新**: [MCP v1.2.0: 12 tools + 8 CC-BY-4.0 datasets](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录) · [7,500 verified OA medical journals](#6-7500-verified-open-access-medical-journals-directory--7500-本可核验-oa-医学期刊库) · [968-page 8-language biostatistics glossary](#120-term-8-language-biostatistics-glossary-968-pages--120-术语八语种生物统计术语库968-页) · [400 8-language biostatistics decision guides](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南) · [11 open-source repositories](#73-open-source-repositories-in-this-ecosystem--本生态的-11-个开源仓库) · [4,846-page 2027 shift calendar matrix](https://jipaiban.junshian.cn/calendars-2027/)
 
 ---
 
@@ -73,6 +73,7 @@ Tools for screening, flow diagram generation, protocol registration, risk-of-bia
 - **[EQUATOR Network](https://www.equator-network.org/)** — Central library of health research reporting guidelines: CONSORT (RCTs), STROBE (observational), PRISMA (systematic reviews), STARD (diagnostic accuracy), TRIPOD+AI (prediction models), and CARE (case reports). / 国际临床研究报告规范总目录。
 - **[ClinicalTrials.gov](https://clinicaltrials.gov/) / [ChiCTR](https://www.chictr.org.cn/)** — Public clinical trial registries for protocol registration and outcome verification. / 临床试验公开注册平台。
 - **[R `pwr` & `epiR`](https://cran.r-project.org/)** — Reproducible command-line statistical power and epidemiology calculations in R. / 可复现的 R 语言样本量与流行病学计算包。
+- **[`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator)** — Open-source, zero-dependency Python package and CLI covering 15 classic clinical sample-size and power formulas, with an R reference implementation. / 开源零依赖 Python 包与 CLI，覆盖 15 个经典临床样本量与效能公式，附 R 对照实现。
 
 ### Biostatistics Method Selection & Reporting Guides (36 EN + 36 中文) / 生物统计方法选型与报告规范库
 
@@ -154,6 +155,7 @@ Four machine- and human-readable reference families, all free and no-login, alig
 - **One vocabulary, eight languages**: checklist item IDs, calculator input labels and phrasebank function tags stay identical across locales, which makes the set usable for multi-country author teams and for machine translation QA.
 - **Calculators are reproducible, not magic**: results expose the formula, the inputs and the AS241 quantile used, so a reviewer can re-derive the number in R with `pwr` or `TrialSize`.
 - **Phrasebank is descriptive, not generative**: it supplies wording patterns for a claim you have already established, with no fabricated citations, no invented p-values and no journal-specific promises.
+- **Reuse the checklist source**: [`clinical-biostatistics-and-reporting-checklists`](https://github.com/871922384/clinical-biostatistics-and-reporting-checklists) publishes the same 6 standards as 204 bilingual Markdown items, plus 49 statistical rules, 120 terms, 128 SCI sentence patterns and 8 protocol blueprints. / 同一批 6 套规范以 204 条双语 Markdown 条目开源，并附 49 条统计规则、120 条术语、128 条 SCI 句型与 8 份方案蓝图。
 
 ### 120-Term 8-Language Biostatistics Glossary (968 pages) / 120 术语八语种生物统计术语库（968 页）
 
@@ -183,6 +185,7 @@ A directory of **7,500 medical and health journals** cross-checked against **DOA
 - **41 medical subject aggregates**: cardiology, oncology, paediatrics, nursing, public health, dentistry, psychiatry and the rest, each aggregating the journals classified into that subject.
 - **Source transparency over scores**: the directory deliberately **does not display impact factor, quartile or other citation-metric snapshots**. It tells you whether a journal is genuinely open access and under which license, which is the question that actually blocks a submission.
 - **Built for lawful reuse**: fields are CC0-derived metadata, so the pages can be quoted, re-indexed and cited by other tools.
+- **Reuse the dataset directly**: [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) ships the same 7,500 records as CSV/JSONL with Python and R examples, including the 1,582 no-APC, 3,505 with-APC and 2,413 undisclosed split. / 同一批 7,500 条记录以 CSV/JSONL 开源，附 Python 与 R 示例，并保留 1,582 / 3,505 / 2,413 的 APC 分层。
 
 ---
 
@@ -232,9 +235,25 @@ The server ships **8 CC-BY-4.0 datasets** that can be downloaded and reused with
 - **No auth, no rate-limit key, no vendor lock-in**: the catalogs are static JSON and the MCP server runs locally over stdio.
 - **Same facts as the human pages**: tool output is generated from the same datasets that back §3–§6, so an agent answer and the corresponding page cannot drift apart.
 
-**Related repositories / 相关仓库**:
-[`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) — 8 global shift `.csv` / `.ics` templates plus the 2,016-page 2027 holiday-overlap calendar matrix, 96 country indexes and 24 career guides.
-[`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) — downloadable project, submission and shift-rotation templates.
+### 7.3 Open-source repositories in this ecosystem / 本生态的 11 个开源仓库
+
+All repositories are public, free to use without an account, and state their own scope. The four live sites now publish **129,536 indexable URLs across 8 languages**; the shift site alone is **4,846 pages**, including 2027 monthly printable calendars.
+
+以下仓库全部公开、免账号，并各自写明适用范围。四个线上站点合计 **129,536 条 8 语种可索引 URL**；倒班站单独 **4,846 页**，含 2027 逐月可打印日历。
+
+| Repository | Version | What it provides |
+| --- | --- | --- |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.2.0` | 12 no-auth MCP tools and 8 CC-BY-4.0 datasets; `npx -y github:871922384/jikeyan-research-mcp` |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.0.0` | 5 cross-platform agent skills; `npx skills add 871922384/jikeyan-agent-skills` |
+| [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 DOAJ + OpenAlex biomedical OA journals, 41 subjects, Python and R examples |
+| [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 publication-grade figure types: zero-dependency Python SVG CLI plus 12 R and 12 Python templates, synthetic data only |
+| [`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator) | `v1.0.0` | 15 clinical sample-size and power formulas; zero-dependency Python package, CLI and R reference |
+| [`clinical-biostatistics-and-reporting-checklists`](https://github.com/871922384/clinical-biostatistics-and-reporting-checklists) | `v1.0.0` | 6 reporting standards, 204 bilingual checklist items, 49 statistical rules, 120 terms, 128 SCI sentence patterns, 8 protocol blueprints |
+| [`pubmed-doi-open-access-cli`](https://github.com/871922384/pubmed-doi-open-access-cli) | `v1.0.0` | Zero-dependency DOI / PMID / PMCID lookup, BibTeX and RIS export, lawful OA search |
+| [`global-shift-calendars-2027-ics`](https://github.com/871922384/global-shift-calendars-2027-ics) | `v1.0.0` | 273 RFC 5545 2027 `.ics` calendars: 12 countries × 21 patterns plus 21 generic calendars, 24 careers |
+| [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | This directory: free clinical research tools, OA journals, glossary, guides, checklists and MCP surface |
+| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | Global shift `.csv` / `.ics` templates, the 4,846-page 2027 calendar matrix, country indexes and 24 career guides |
+| [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | Downloadable research project, submission and shift-rotation templates, cross-linked with both Awesome indexes |
 
 ---
 
@@ -244,6 +263,7 @@ The server ships **8 CC-BY-4.0 datasets** that can be downloaded and reused with
 - **[DOI / PMID Citation Generator & Lookup (EN)](https://global.jikeyan.cn/en/tools/doi-citation-generator/)** | **[DOI / PMID 题录查询与修复 (中文)](https://jikeyan.cn/tools/doi-pmid-lookup/)** — Free, browser-based metadata lookup and citation formatting from DOI, PMID, or ISSN without creating an account. / 免费免登录的 DOI / PMID 题录补全与引用格式生成工具。
 - **[JabRef](https://www.jabref.org/)** — Open-source, local-first BibTeX / BibLaTeX reference manager. / 开源本地优先 BibTeX 文献管理器。
 - **[Citation Style Language (CSL)](https://citationstyles.org/)** — Open XML specification and repository of thousands of journal citation styles (Vancouver, AMA, APA, Nature, etc.). / 开源期刊引用格式标准与样式库。
+- **[`pubmed-doi-open-access-cli`](https://github.com/871922384/pubmed-doi-open-access-cli)** — Open-source, zero-dependency command-line tool for DOI / PMID / PMCID cross-lookup, BibTeX and RIS export, and lawful OA search across Crossref, Europe PMC, OpenAlex and DOAJ. / 开源零依赖命令行工具，支持 DOI / PMID / PMCID 互查、BibTeX / RIS 导出与合法 OA 检索。
 
 ---
 
