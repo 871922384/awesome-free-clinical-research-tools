@@ -1,0 +1,121 @@
+# Awesome Free Clinical Research Tools
+
+> A curated, bilingual (English / 中文) directory of free, no-login, and local-first tools, open academic infrastructure, and reporting checklists for clinical research, systematic reviews, and meta-analyses.
+>
+> 精选免费、免登录、本地优先的临床科研与系统评价 / Meta 分析工具、公开学术基础设施及报告核对清单（中英双语）。
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+**Live Free Web Tools Hub / 免费在线工具聚合页**:
+- English: [https://global.jikeyan.cn/en/tools/](https://global.jikeyan.cn/en/tools/)
+- 中文: [https://jikeyan.cn/](https://jikeyan.cn/)
+
+---
+
+## Table of Contents / 目录
+
+1. [Open Academic Infrastructure & Metadata APIs / 公开学术基础设施](#1-open-academic-infrastructure--metadata-apis--公开学术基础设施)
+2. [Systematic Review & Meta-Analysis / 系统评价与 Meta 分析](#2-systematic-review--meta-analysis--系统评价与-meta-分析)
+3. [Sample Size, Biostatistics & Reporting Guidelines / 样本量、生物统计与报告规范](#3-sample-size-biostatistics--reporting-guidelines--样本量生物统计与报告规范)
+4. [Open-Access Discovery & Citation Lookup / 开放获取检索与题录修复](#4-open-access-discovery--citation-lookup--开放获取检索与题录修复)
+5. [Submission Planning & Research Project Workbenches / 投稿排期与科研进度管理](#5-submission-planning--research-project-workbenches--投稿排期与科研进度管理)
+6. [Local-First Literature Reading & Browser Helpers / 本地优先文献阅读与浏览器辅助](#6-local-first-literature-reading--browser-helpers--本地优先文献阅读与浏览器辅助)
+7. [Included Checklists & Reference Guides / 仓库内置实用清单](#7-included-checklists--reference-guides--仓库内置实用清单)
+8. [Contributing / 贡献指南](#8-contributing--贡献指南)
+
+---
+
+## 1. Open Academic Infrastructure & Metadata APIs / 公开学术基础设施
+
+Core open registries and bibliographic APIs that require no paywall or institutional proxy for metadata discovery and lawful open-access verification.
+
+| Resource | Focus | Access | Link |
+| --- | --- | --- | --- |
+| **Crossref** | Authoritative DOI registration and bibliographic metadata API / 权威 DOI 注册与题录元数据接口 | Free, open REST API | [crossref.org](https://www.crossref.org/) |
+| **Europe PMC** | Biomedical literature index, full-text open-access XML/PDF, and grant links / 生物医学文献与开放获取全文检索 | Free, no login | [europepmc.org](https://europepmc.org/) |
+| **OpenAlex** | Open catalog of scholarly papers, authors, institutions, and open-access status / 开放学术图谱与 OA 状态检索 | Free, CC0 metadata | [openalex.org](https://openalex.org/) |
+| **Unpaywall** | Legal open-access full-text locator across repositories and publishers / 合法开放获取全文来源定位 | Free API & lookup | [unpaywall.org](https://unpaywall.org/) |
+| **DOAJ** | Directory of Open Access Journals with peer-review and license metadata / 开放获取期刊目录与许可信息 | Free, public directory | [doaj.org](https://doaj.org/) |
+| **PubMed & NCBI E-utilities** | MEDLINE / biomedical citations and programmatic search API / 生物医学核心题录与检索接口 | Free, public | [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/) |
+| **arXiv / bioRxiv / medRxiv** | Open preprint servers for quantitative biology, medicine, and health sciences / 生命科学与医学预印本平台 | Free, open access | [medrxiv.org](https://www.medrxiv.org/) |
+| **ORCID & ROR** | Persistent identifiers for researchers and research organizations / 学者与研究机构持久标识符 | Free, open registries | [orcid.org](https://orcid.org/) / [ror.org](https://ror.org/) |
+
+---
+
+## 2. Systematic Review & Meta-Analysis / 系统评价与 Meta 分析
+
+Tools for screening, flow diagram generation, protocol registration, risk-of-bias assessment, and statistical pooling.
+
+- **[PRISMA 2020 Flow Diagram Builder (EN)](https://global.jikeyan.cn/en/tools/prisma-2020-flow-diagram/)** | **[PRISMA 2020 流程图生成器 (中文)](https://jikeyan.cn/tools/prisma-flow-builder/)** — Free, browser-based, no-login PRISMA 2020 flow diagram generator for systematic reviews and meta-analyses with structured counts and clean export. / 免费免登录的 PRISMA 2020 流程图在线生成工具。
+- **[PRISMA Statement](https://www.prisma-statement.org/)** — Official PRISMA 2020 checklist, explanation and elaboration documents, and flow diagram templates. / PRISMA 2020 官方指南与模板。
+- **[PROSPERO](https://www.crd.york.ac.uk/prospero/)** — International prospective register of systematic reviews. / 系统评价国际前瞻性注册平台。
+- **[RoB 2 & ROBINS-I](https://www.riskofbias.info/)** — Cochrane risk-of-bias tools for randomized trials (RoB 2) and non-randomized studies of interventions (ROBINS-I). / 随机与非随机研究偏倚风险评估工具。
+- **[R `meta` & `metafor`](https://www.metafor-project.org/)** — Open-source R packages for fixed/random-effects models, forest plots, funnel plots, and meta-regression. / 开源 Meta 分析与森林图 R 包。
+- **[ASReview LAB](https://asreview.nl/)** — Local-first open-source active-learning software for title/abstract screening. / 本地优先开源文献初筛工具。
+
+---
+
+## 3. Sample Size, Biostatistics & Reporting Guidelines / 样本量、生物统计与报告规范
+
+- **[Clinical Sample Size Calculator (EN)](https://global.jikeyan.cn/en/tools/sample-size-calculator/)** | **[临床研究样本量估算器 (中文)](https://jikeyan.cn/tools/sample-size-estimator/)** — Free, no-login browser calculator for common clinical study designs (two-group means, proportions, survival/event rates, and attrition adjustment). / 免费免登录的临床研究样本量在线估算器。
+- **[G\*Power](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower)** — Free desktop power analysis software for t-tests, F-tests, chi-square, and exact tests. / 免费跨平台统计功效与样本量桌面软件。
+- **[EQUATOR Network](https://www.equator-network.org/)** — Central library of health research reporting guidelines: CONSORT (RCTs), STROBE (observational), PRISMA (systematic reviews), STARD (diagnostic accuracy), TRIPOD+AI (prediction models), and CARE (case reports). / 国际临床研究报告规范总目录。
+- **[ClinicalTrials.gov](https://clinicaltrials.gov/) / [ChiCTR](https://www.chictr.org.cn/)** — Public clinical trial registries for protocol registration and outcome verification. / 临床试验公开注册平台。
+- **[R `pwr` & `epiR`](https://cran.r-project.org/)** — Reproducible command-line statistical power and epidemiology calculations in R. / 可复现的 R 语言样本量与流行病学计算包。
+
+---
+
+## 4. Open-Access Discovery & Citation Lookup / 开放获取检索与题录修复
+
+- **[Open-Access Paper Finder (EN)](https://global.jikeyan.cn/en/tools/open-access-paper-finder/)** | **[开放获取文献检索 (中文)](https://jikeyan.cn/tools/oa-finder/)** — Free, no-login lookup for lawful open-access PDFs across public sources (such as Europe PMC, OpenAlex, Unpaywall, DOAJ, and preprint servers) with source and license transparency. Does not bypass publisher paywalls. / 免费免登录的合法开放获取文献检索工具，明确标注来源与许可，不绕过出版方访问控制。
+- **[DOI / PMID Citation Generator & Lookup (EN)](https://global.jikeyan.cn/en/tools/doi-citation-generator/)** | **[DOI / PMID 题录查询与修复 (中文)](https://jikeyan.cn/tools/doi-pmid-lookup/)** — Free, browser-based metadata lookup and citation formatting from DOI, PMID, or ISSN without creating an account. / 免费免登录的 DOI / PMID 题录补全与引用格式生成工具。
+- **[JabRef](https://www.jabref.org/)** — Open-source, local-first BibTeX / BibLaTeX reference manager. / 开源本地优先 BibTeX 文献管理器。
+- **[Citation Style Language (CSL)](https://citationstyles.org/)** — Open XML specification and repository of thousands of journal citation styles (Vancouver, AMA, APA, Nature, etc.). / 开源期刊引用格式标准与样式库。
+
+---
+
+## 5. Submission Planning & Research Project Workbenches / 投稿排期与科研进度管理
+
+- **[Submission Timeline Planner (中文)](https://jikeyan.cn/tools/submission-timeline/)** — Free web tool to map manuscript preparation, ethics/registration checkpoints, submission, revision, and follow-up milestones. / 免费论文投稿时间线排期工具。
+- **[极科研 (Jikeyan)](https://jikeyan.cn/jikeyan/)** — Local-first clinical research project progress workbench (iOS / Android / Web) for managing projects, milestones, waiting items, submissions, and timelines.
+  - Usable without sign-in; personal notes remain on device (SQLite on native, local JSON on web).
+  - **Explicit Scope Boundary**: Not a patient-level CRF and not a medical device; does not collect patient names, admission numbers, diagnoses, or follow-up text. No official in-app paid chat, no subscription, and no payment. Users may optionally connect their own automation agent via an API key.
+  - 中文说明：本地优先的临床科研项目进度工作台，免登录可用，个人笔记留在设备本机；明确**不是患者级 CRF**，不收集患者隐私或病例数据；无官方应用内付费聊天与订阅付费。
+- **[OSF (Open Science Framework)](https://osf.io/)** — Free, open platform for pre-registration, study materials, and reproducible analysis files. / 开源开放科学预注册与材料托管平台。
+
+---
+
+## 6. Local-First Literature Reading & Browser Helpers / 本地优先文献阅读与浏览器辅助
+
+- **[极阅 (Jiyue)](https://jikeyan.cn/jiyue/)** — Free, ad-free, no-account, local-first literature PDF reader for iPhone (iOS 18+).
+  - Import user-owned PDFs or article packages from Files; content, highlights, bookmarks, and reading positions stay on device.
+  - Search lawful open-access PDFs across Europe PMC, arXiv, bioRxiv, medRxiv, OpenAlex, Unpaywall, and DOAJ, with user confirmation of source and license before download. Does not bypass publisher access controls.
+  - On-device selection translation via Apple's system translation by default; optional user-configured online translation sends only the selected text (PDF bytes, notes, and highlights are not uploaded).
+  - Supports bibliographic metadata repair for DOI, PMID, and ISSN. Not a medical diagnostic or clinical decision tool.
+- **[极研期刊助手 (JiYan Journal Companion)](https://jikeyan.cn/jiyan-journal-companion/)** — Independent Chrome / Edge browser extension (separate from the 极阅 iOS app).
+  - Displays traceable, source-labeled basic journal information with Chinese labels on PubMed, PMC, Google Scholar, CNKI (中国知网), Wanfang (万方), and X-MOL.
+  - Focuses on source transparency for basic journal information; does not provide impact factor rankings or submission recommendations.
+
+---
+
+## 7. Included Checklists & Reference Guides / 仓库内置实用清单
+
+This repository includes ready-to-use Markdown checklists you can copy directly into your study protocol or manuscript folder:
+
+- [`checklists/prisma-2020-checklist.md`](checklists/prisma-2020-checklist.md) — Practical PRISMA 2020 reporting and flow-diagram reconciliation checklist (EN / 中文).
+- [`checklists/sample-size-reporting-checklist.md`](checklists/sample-size-reporting-checklist.md) — Essential parameters to document and report for clinical sample size justification (EN / 中文).
+- [`checklists/open-access-licenses-guide.md`](checklists/open-access-licenses-guide.md) — Quick reference for Open Access routes (Gold, Green, Diamond, Bronze, Hybrid) and Creative Commons reuse rights (EN / 中文).
+
+---
+
+## 8. Contributing / 贡献指南
+
+Pull requests are welcome for genuinely free, open-access, or local-first clinical research tools and checklists. Please ensure:
+1. Every entry includes a working public URL and an accurate, non-promotional description.
+2. Tools with paywalls, mandatory enterprise logins, or unverified clinical claims are not listed.
+3. All biomedical and legal boundaries (e.g., open-access license compliance, non-CRF data hygiene) are clearly respected.
+
+## License
+
+Released under the [MIT License](LICENSE).
