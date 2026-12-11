@@ -11,7 +11,7 @@
 - English: [https://global.jikeyan.cn/en/tools/](https://global.jikeyan.cn/en/tools/)
 - 中文: [https://jikeyan.cn/](https://jikeyan.cn/)
 
-**In this release / 本次更新**: [400 8-language biostatistics decision guides](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南) · [8-language checklists, AS241 calculators and SCI phrasebank](#5-8-language-reporting-checklists-as241-calculators--sci-phrasebank--八语种核对单as241-计算器与-sci-句型库) · [5,000 open-access medical journals](#6-5000-verified-open-access-medical-journals-directory--5000-本可核验-oa-医学期刊库) · [open-source MCP server and agent catalogs](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录)
+**In this release / 本次更新**: [MCP v1.2.0: 12 tools + 8 CC-BY-4.0 datasets](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录) · [7,500 verified OA medical journals](#6-7500-verified-open-access-medical-journals-directory--7500-本可核验-oa-医学期刊库) · [968-page 8-language biostatistics glossary](#120-term-8-language-biostatistics-glossary-968-pages--120-术语八语种生物统计术语库968-页) · [400 8-language biostatistics decision guides](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南)
 
 ---
 
@@ -22,7 +22,7 @@
 3. [Sample Size, Biostatistics & Reporting Guidelines / 样本量、生物统计与报告规范](#3-sample-size-biostatistics--reporting-guidelines--样本量生物统计与报告规范)
 4. [400 8-Language Biostatistics Decision Guides (R / Python / SPSS) / 400 篇八语种生物统计实操指南](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南)
 5. [8-Language Reporting Checklists, AS241 Calculators & SCI Phrasebank / 八语种核对单、AS241 计算器与 SCI 句型库](#5-8-language-reporting-checklists-as241-calculators--sci-phrasebank--八语种核对单as241-计算器与-sci-句型库)
-6. [5,000 Verified Open-Access Medical Journals Directory / 5,000 本可核验 OA 医学期刊库](#6-5000-verified-open-access-medical-journals-directory--5000-本可核验-oa-医学期刊库)
+6. [7,500 Verified Open-Access Medical Journals Directory / 7,500 本可核验 OA 医学期刊库](#6-7500-verified-open-access-medical-journals-directory--7500-本可核验-oa-医学期刊库)
 7. [MCP Server & Machine-Readable Agent Catalogs / MCP Server 与机器可读 Agent 目录](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录)
 8. [Open-Access Discovery & Citation Lookup / 开放获取检索与题录修复](#8-open-access-discovery--citation-lookup--开放获取检索与题录修复)
 9. [Submission Planning & Research Project Workbenches / 投稿排期与科研进度管理](#9-submission-planning--research-project-workbenches--投稿排期与科研进度管理)
@@ -148,25 +148,39 @@ Four machine- and human-readable reference families, all free and no-login, alig
 | **Clinical reporting checklists** | 8 languages | CONSORT (RCT), STROBE (observational), PRISMA 2020 (systematic review), TRIPOD (prediction model), CARE (case report), STARD (diagnostic accuracy) — item-by-item with the section each item belongs to | [jikeyan.cn/checklists/](https://jikeyan.cn/checklists/) |
 | **AS241 sample-size calculators** | 8 languages | Browser-side sample-size and power calculation built on the AS241 normal-quantile algorithm: means, proportions, non-inferiority margins, survival events, attrition adjustment | [jikeyan.cn/calculators/](https://jikeyan.cn/calculators/) |
 | **SCI phrasebank** | 8 languages | Reusable academic phrasing for methods, results, discussion and limitation paragraphs, each phrase tagged by function (compare, hedge, attribute, transition) | [jikeyan.cn/phrases/](https://jikeyan.cn/phrases/) |
+| **Biostatistics glossary** | 8 languages | 120 clinical-research and biostatistics terms, each with a short definition, a worked usage note and cross-links to the method pages above | [jikeyan.cn/glossary/](https://jikeyan.cn/glossary/) · [English](https://global.jikeyan.cn/en/glossary/) |
 | **Repository checklists (§11)** | EN / 中文 | The three Markdown checklists bundled in this repo, ready to drop into a protocol folder | [checklists/](checklists/) |
 
 - **One vocabulary, eight languages**: checklist item IDs, calculator input labels and phrasebank function tags stay identical across locales, which makes the set usable for multi-country author teams and for machine translation QA.
 - **Calculators are reproducible, not magic**: results expose the formula, the inputs and the AS241 quantile used, so a reviewer can re-derive the number in R with `pwr` or `TrialSize`.
 - **Phrasebank is descriptive, not generative**: it supplies wording patterns for a claim you have already established, with no fabricated citations, no invented p-values and no journal-specific promises.
 
----
+### 120-Term 8-Language Biostatistics Glossary (968 pages) / 120 术语八语种生物统计术语库（968 页）
 
-## 6. 5,000 Verified Open-Access Medical Journals Directory / 5,000 本可核验 OA 医学期刊库
-
-A directory of **5,000 medical and health journals** cross-checked against **DOAJ** (peer-review status, license, APC transparency) and **OpenAlex** (ISSN mapping, subject classification, open-access status). Every entry is built from those two open sources and states which source each field came from.
+**120 biostatistics glossary terms × 8 languages = 960 entity pages + 8 index pages = 968 pages**, added in the same release as the 7,500-journal directory. Each term page gives a one-paragraph definition written for clinical researchers, the assumptions or common misreadings that matter in practice, the related method page, and the source note. The glossary is also shipped as a CC-BY-4.0 dataset and exposed through the `lookup_clinical_glossary` MCP tool.
 
 | Entry Point | Language | Coverage |
 | --- | --- | --- |
-| [jikeyan.cn/journals/](https://jikeyan.cn/journals/) | 中文 | 5,000 本期刊实体页 + 40 个医学学科聚合页 + 期刊索引 |
-| [global.jikeyan.cn/en/journals/](https://global.jikeyan.cn/en/journals/) | English | The same 5,000 entities in English, with subject aggregates and index pages |
+| [jikeyan.cn/glossary/](https://jikeyan.cn/glossary/) | 中文 | 120 个临床研究与生物统计术语 + 8 个索引页 |
+| [global.jikeyan.cn/en/glossary/](https://global.jikeyan.cn/en/glossary/) | English | The same 120 terms in English, with the same cross-links |
+
+- **One term, one stable URL per language**: cite the Chinese page in an internal protocol and the English page in a manuscript without re-deriving the definition.
+- **Definitions, not scores**: the glossary explains concepts such as confounding, censoring, non-inferiority margin and multiplicity; it publishes no journal metric and no diagnostic conclusion.
+- **Machine-readable**: the same 120 entries are in `clinical-research-glossary-120.json` (CC-BY-4.0) and in the MCP server, so a page and an agent answer cannot drift apart.
+
+---
+
+## 6. 7,500 Verified Open-Access Medical Journals Directory / 7,500 本可核验 OA 医学期刊库
+
+A directory of **7,500 medical and health journals** cross-checked against **DOAJ** (peer-review status, license, APC transparency) and **OpenAlex** (ISSN mapping, subject classification, open-access status). Every entry is built from those two open sources and states which source each field came from.
+
+| Entry Point | Language | Coverage |
+| --- | --- | --- |
+| [jikeyan.cn/journals/](https://jikeyan.cn/journals/) | 中文 | 7,500 本期刊实体页 + 41 个医学学科聚合页 + 期刊索引 |
+| [global.jikeyan.cn/en/journals/](https://global.jikeyan.cn/en/journals/) | English | The same 7,500 entities in English, with subject aggregates and index pages |
 
 - **Entity pages, not listicles**: each journal has its own stable URL with ISSN, publisher, license route (Gold / Green / Diamond / Hybrid), subject classification and the DOAJ or OpenAlex record it was derived from.
-- **40 medical subject aggregates**: cardiology, oncology, paediatrics, nursing, public health, dentistry, psychiatry and the rest, each aggregating the journals classified into that subject.
+- **41 medical subject aggregates**: cardiology, oncology, paediatrics, nursing, public health, dentistry, psychiatry and the rest, each aggregating the journals classified into that subject.
 - **Source transparency over scores**: the directory deliberately **does not display impact factor, quartile or other citation-metric snapshots**. It tells you whether a journal is genuinely open access and under which license, which is the question that actually blocks a submission.
 - **Built for lawful reuse**: fields are CC0-derived metadata, so the pages can be quoted, re-indexed and cited by other tools.
 
@@ -178,7 +192,7 @@ Everything above is also exposed to AI agents as tools and JSON catalogs, so an 
 
 ### 7.1 Open-source MCP server (MIT)
 
-[**`jikeyan-research-mcp`**](https://github.com/871922384/jikeyan-research-mcp) — MIT-licensed, no API key, no account, no telemetry. One-line start:
+[**`jikeyan-research-mcp` v1.2.0**](https://github.com/871922384/jikeyan-research-mcp/releases/tag/v1.2.0) — MIT-licensed, no API key, no account, no telemetry, **12 tools and 8 CC-BY-4.0 datasets**. One-line start:
 
 ```bash
 npx -y github:871922384/jikeyan-research-mcp
@@ -194,8 +208,12 @@ npx -y github:871922384/jikeyan-research-mcp
 | `search_open_access` | Lawful open-access locations via Europe PMC, OpenAlex, Unpaywall, DOAJ and preprint servers — never a paywall bypass |
 | `generate_submission_timeline` | Backward-planned submission, revision and resubmission milestones |
 | `generate_shift_cycle` | RFC 5545 `.ics` shift-cycle calendars (shared with the shift-template repository below) |
+| `search_oa_medical_journals` | Offline search over the 7,500 verified open-access biomedical journals, 41 subject aggregates |
+| `get_2027_holiday_shift_calendar` | 12-country 2027 public-holiday × shift-overlap calendars and download links |
+| `lookup_clinical_glossary` | Look up any of the 120 clinical-research and biostatistics glossary terms in 8 languages |
+| `design_clinical_study_protocol` | Eight study-protocol blueprints (design, outcomes, sample-size inputs, ethics and reporting checkpoints) |
 
-The server ships **4 CC-BY-4.0 datasets** that can be downloaded and reused without the server: 128 bilingual SCI phrases, 49 biostatistics decision rules, 204 checklist items across 6 reporting guidelines, and 21 shift-cycle templates.
+The server ships **8 CC-BY-4.0 datasets** that can be downloaded and reused without the server: 128 bilingual SCI phrases, 49 biostatistics decision rules, 204 checklist items across 6 reporting guidelines, 21 shift-cycle templates, 7,500 OA journal records across 41 subjects, 141 public holidays for 12 countries, 120 glossary terms, and 8 study-protocol blueprints.
 
 ### 7.2 Public agent discovery endpoints
 
@@ -215,7 +233,7 @@ The server ships **4 CC-BY-4.0 datasets** that can be downloaded and reused with
 - **Same facts as the human pages**: tool output is generated from the same datasets that back §3–§6, so an agent answer and the corresponding page cannot drift apart.
 
 **Related repositories / 相关仓库**:
-[`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) — 8 global shift `.csv` / `.ics` templates plus 332 2027 shift-calendar pages.
+[`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) — 8 global shift `.csv` / `.ics` templates plus the 2,016-page 2027 holiday-overlap calendar matrix, 96 country indexes and 24 career guides.
 [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) — downloadable project, submission and shift-rotation templates.
 
 ---
