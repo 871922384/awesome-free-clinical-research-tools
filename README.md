@@ -11,7 +11,7 @@
 - English: [https://global.jikeyan.cn/en/tools/](https://global.jikeyan.cn/en/tools/)
 - 中文: [https://jikeyan.cn/](https://jikeyan.cn/)
 
-**In this release / 本次更新**: [MCP v1.6.0: 23 tools + 8 CC-BY-4.0 datasets](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录) · [7,500 verified OA medical journals](#6-7500-verified-open-access-medical-journals-directory--7500-本可核验-oa-医学期刊库) · [968-page 8-language biostatistics glossary](#120-term-8-language-biostatistics-glossary-968-pages--120-术语八语种生物统计术语库968-页) · [400 8-language biostatistics decision guides](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南) · [22 open-source ecosystem repositories](#73-open-source-repositories-in-this-ecosystem--本生态的-22-个开源仓库) · [9,198-page 2027 shift calendar site](https://jipaiban.junshian.cn/calendars-2027/)
+**In this release / 本次更新**: [MCP v1.7.0: 25 tools + 8 CC-BY-4.0 datasets](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录) · [7,500 verified OA medical journals](#6-7500-verified-open-access-medical-journals-directory--7500-本可核验-oa-医学期刊库) · [968-page 8-language biostatistics glossary](#120-term-8-language-biostatistics-glossary-968-pages--120-术语八语种生物统计术语库968-页) · [400 8-language biostatistics decision guides](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南) · [24 open-source ecosystem repositories](#73-open-source-repositories-in-this-ecosystem--本生态的-24-个开源仓库) · [9,198-page 2027 shift calendar site](https://jipaiban.junshian.cn/calendars-2027/)
 
 ---
 
@@ -195,7 +195,7 @@ Everything above is also exposed to AI agents as tools and JSON catalogs, so an 
 
 ### 7.1 Open-source MCP server (MIT)
 
-[**`jikeyan-research-mcp` v1.6.0**](https://github.com/871922384/jikeyan-research-mcp/releases/tag/v1.6.0) — MIT-licensed, no API key, no account, no telemetry, **23 tools and 8 CC-BY-4.0 datasets**, 133/133 tests. One-line start:
+[**`jikeyan-research-mcp` v1.7.0**](https://github.com/871922384/jikeyan-research-mcp/releases/tag/v1.7.0) — MIT-licensed, no API key, no account, no telemetry, **25 tools and 8 CC-BY-4.0 datasets**, 151/151 tests. One-line start:
 
 ```bash
 npx -y github:871922384/jikeyan-research-mcp
@@ -223,6 +223,8 @@ npx -y github:871922384/jikeyan-research-mcp
 | `grade_evidence_sof` | GRADE certainty rating and Summary of Findings: OR / RR / HR to absolute risk per 1,000, Altman NNT, OIS, five downgrade and three upgrade domains with footnotes |
 | `pool_missing_data` | Clinical missing-data audit, Rubin's Rules pooling with Barnard–Rubin degrees of freedom, FMI and tipping-point sensitivity analysis |
 | `adjust_multiple_testing` | Seven FWER/FDR corrections, Storey q-values and Lan-DeMets O'Brien-Fleming / Pocock / HSD group-sequential boundaries |
+| `analyze_competing_risks_cif` | Aalen-Johansen cumulative incidence per cause, Aalen influence-function SEs, log-log CIs, the Gray (1988) K-sample test, and the naive `1 − KM` over-estimate at landmarks |
+| `run_network_meta_analysis` | Rücker (2012) graph-theoretical NMA for two- and multi-arm trials: pseudoinverse down-weighting, common-effect and generalised DL random effects, all-pairs league table, P-scores and node-splitting |
 
 The server ships **8 CC-BY-4.0 datasets** that can be downloaded and reused without the server: 128 bilingual SCI phrases, 49 biostatistics decision rules, 204 checklist items across 6 reporting guidelines, 21 shift-cycle templates, 7,500 OA journal records across 41 subjects, 141 public holidays for 12 countries, 120 glossary terms, and 8 study-protocol blueprints.
 
@@ -243,7 +245,7 @@ The server ships **8 CC-BY-4.0 datasets** that can be downloaded and reused with
 - **No auth, no rate-limit key, no vendor lock-in**: the catalogs are static JSON and the MCP server runs locally over stdio.
 - **Same facts as the human pages**: tool output is generated from the same datasets that back §3–§6, so an agent answer and the corresponding page cannot drift apart.
 
-### 7.3 Open-source repositories in this ecosystem / 本生态的 22 个开源仓库
+### 7.3 Open-source repositories in this ecosystem / 本生态的 24 个开源仓库
 
 All repositories are public, free to use without an account, and state their own scope. The four live sites now publish **133,888 indexable URLs across 8 languages**; the shift site alone is **9,198 pages**, including 2027 monthly printable calendars, 1,128 single-holiday duty-matrix pages, 1,536 career × pattern pages (24 careers × 8 patterns × 8 languages) and 210 pairwise shift-pattern comparisons in 8 languages.
 
@@ -251,8 +253,8 @@ All repositories are public, free to use without an account, and state their own
 
 | Repository | Version | What it provides |
 | --- | --- | --- |
-| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.6.0` | 23 no-auth MCP tools and 8 CC-BY-4.0 datasets; 133/133 tests; `npx -y github:871922384/jikeyan-research-mcp` |
-| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.4.0` | 15 cross-platform agent skills, including meta-analysis, diagnostic accuracy, survival analysis, Table 1, Table 2 regression, RCT randomization, agreement/reliability, GRADE, Rubin's Rules and multiple testing; 34/34 tests, 66 HTTP-200 endpoints; `npx skills add 871922384/jikeyan-agent-skills` |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.7.0` | 25 no-auth MCP tools and 8 CC-BY-4.0 datasets; 151/151 tests; `npx -y github:871922384/jikeyan-research-mcp` |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.5.0` | 17 cross-platform agent skills, including meta-analysis, network meta-analysis, diagnostic accuracy, survival analysis, competing risks, Table 1, Table 2 regression, RCT randomization, agreement/reliability, GRADE, Rubin's Rules and multiple testing; 34/34 tests, 66 HTTP-200 endpoints; `npx skills add 871922384/jikeyan-agent-skills` |
 | [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 DOAJ + OpenAlex biomedical OA journals, 41 subjects, Python and R examples |
 | [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 publication-grade figure types: zero-dependency Python SVG CLI plus 12 R and 12 Python templates, synthetic data only |
 | [`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator) | `v1.0.0` | 15 clinical sample-size and power formulas; zero-dependency Python package, CLI and R reference |
@@ -270,6 +272,8 @@ All repositories are public, free to use without an account, and state their own
 | [`clinical-evidence-grading-grade-cli`](https://github.com/871922384/clinical-evidence-grading-grade-cli) | `v1.0.0` | `grade-sof`: GRADE certainty and Summary of Findings, OR / RR / HR to absolute risk per 1,000, Altman NNT, OIS, five downgrade and three upgrade domains; 34/34 tests, R 4.6.1 bit-identical Δ=0.0 |
 | [`missing-data-rubins-rules-cli`](https://github.com/871922384/missing-data-rubins-rules-cli) | `v1.0.0` | Missing-data audit, Rubin's Rules with Barnard–Rubin degrees of freedom, FMI and tipping-point sensitivity heatmaps; 40/40 tests, R 4.6.1 maximum relative difference 6.2e-14 |
 | [`clinical-multiple-testing-fdr-cli`](https://github.com/871922384/clinical-multiple-testing-fdr-cli) | `v1.0.0` | Seven FWER/FDR methods, Storey q-values and Lan-DeMets O'Brien-Fleming / Pocock / HSD group-sequential boundaries; 59/59 tests, bit-identical to R `p.adjust` and checked against `mvtnorm` |
+| [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | `cif-calc`: Aalen-Johansen CIF, Gray (1988) test, cause-specific Cox and Fine-Gray IPCW subdistribution hazards; R `survival` / `cmprsk` parity to 3e-16–4e-16; 25/25 tests |
+| [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Rücker (2012) graph-theoretical NMA, multi-arm pseudoinverse down-weighting, league table, P-scores and node-splitting; R `netmeta 3.9.0` parity to 2.1e-17–8.9e-16; 50/50 tests |
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | This directory: free clinical research tools, OA journals, glossary, guides, checklists and MCP surface |
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | Global shift `.csv` / `.ics` templates, the 9,198-page 2027 calendar site, country indexes, career guides and 1,536 career × pattern pages |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | Downloadable research project, submission and shift-rotation templates, cross-linked with both Awesome indexes |
