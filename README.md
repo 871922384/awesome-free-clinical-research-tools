@@ -11,7 +11,24 @@
 - English: [https://global.jikeyan.cn/en/tools/](https://global.jikeyan.cn/en/tools/)
 - 中文: [https://jikeyan.cn/](https://jikeyan.cn/)
 
-**In this release / 本次更新**: [MCP v1.7.0: 25 tools + 8 CC-BY-4.0 datasets](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录) · [7,500 verified OA medical journals](#6-7500-verified-open-access-medical-journals-directory--7500-本可核验-oa-医学期刊库) · [968-page 8-language biostatistics glossary](#120-term-8-language-biostatistics-glossary-968-pages--120-术语八语种生物统计术语库968-页) · [400 8-language biostatistics decision guides](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南) · [24 open-source ecosystem repositories](#73-open-source-repositories-in-this-ecosystem--本生态的-24-个开源仓库) · [9,198-page 2027 shift calendar site](https://jipaiban.junshian.cn/calendars-2027/)
+**In this release / 本次更新**: [MCP v1.7.0: 25 tools + 8 CC-BY-4.0 datasets](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录) · [7,500 verified OA medical journals](#6-7500-verified-open-access-medical-journals-directory--7500-本可核验-oa-医学期刊库) · [968-page 8-language biostatistics glossary](#120-term-8-language-biostatistics-glossary-968-pages--120-术语八语种生物统计术语库968-页) · [400 8-language biostatistics decision guides](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南) · [24 open-source ecosystem repositories](#73-open-source-repositories-in-this-ecosystem--本生态的-24-个开源仓库) · [116,300-page 2027 shift calendar site](https://jipaiban.junshian.cn/calendars-2027/) · [30,956 MeSH terms](https://global.jikeyan.cn/en/mesh/) · [27,063 OA journals](https://global.jikeyan.cn/en/oa-directory/) · [120,000 open-access papers](https://global.jikeyan.cn/en/oa-papers/) · [public REST API](https://global.jikeyan.cn/api/v1/openapi.json)
+
+**Open data surfaces (2026-12-12) / 开放数据入口**: The four live sites now publish **3,357,424 indexable URLs across 8 languages** (**1,736,867** unique canonical URLs), up from 776 URLs at cold start (4,326×). New surfaces are the [30,956-term NLM MeSH database](https://global.jikeyan.cn/en/mesh/), the [27,063-title DOAJ + OpenAlex OA directory](https://global.jikeyan.cn/en/oa-directory/), the [120,000-paper CC0 open-access library](https://global.jikeyan.cn/en/oa-papers/), the zero-key [OpenAPI description](https://global.jikeyan.cn/api/v1/openapi.json) and the dynamic `.ics` engine at [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/).
+
+四个线上站点现共 **3,357,424 条 8 语种可索引 URL**（唯一规范 URL **1,736,867**），较冷启动 776 URL 扩容 **4,326 倍**；新增 30,956 条 NLM MeSH 检索词、27,063 本 OA 期刊目录、120,000 篇 CC0 开放获取文献、零鉴权 OpenAPI 与动态 `.ics` 引擎入口。
+
+### Official PyPI packages / 官方 PyPI 包（2026-12-12）
+
+Four packages are installable from PyPI without cloning the repositories:
+
+```bash
+pip install medical-sample-size-calculator   # 15 clinical sample-size and power formulas
+pip install pubmed-doi-open-access-cli       # DOI / PMID / PMCID lookup and lawful OA search
+pip install clinical-figures                 # 12 publication-grade SVG figure types
+pip install meta-analysis-calculator-cli     # OR / RR / RD / MD / SMD / HR pooling
+```
+
+四个官方包均已上线 PyPI：`medical-sample-size-calculator`、`pubmed-doi-open-access-cli`、`clinical-figures`、`meta-analysis-calculator-cli`。
 
 ---
 
@@ -247,9 +264,9 @@ The server ships **8 CC-BY-4.0 datasets** that can be downloaded and reused with
 
 ### 7.3 Open-source repositories in this ecosystem / 本生态的 24 个开源仓库
 
-All repositories are public, free to use without an account, and state their own scope. The four live sites now publish **133,888 indexable URLs across 8 languages**; the shift site alone is **9,198 pages**, including 2027 monthly printable calendars, 1,128 single-holiday duty-matrix pages, 1,536 career × pattern pages (24 careers × 8 patterns × 8 languages) and 210 pairwise shift-pattern comparisons in 8 languages.
+All repositories are public, free to use without an account, and state their own scope. The four live sites now publish **3,357,424 indexable URLs across 8 languages** (1,736,867 unique canonical URLs); the shift site alone is **116,300 pages**, including 107,102 SSR shift URLs, 2027 monthly printable calendars, 1,128 single-holiday duty-matrix pages, 1,536 career × pattern pages (24 careers × 8 patterns × 8 languages) and 210 pairwise shift-pattern comparisons in 8 languages.
 
-以下仓库全部公开、免账号，并各自写明适用范围。四个线上站点合计 **133,888 条 8 语种可索引 URL**；倒班站单独 **9,198 页**，含 2027 逐月可打印日历、1,128 个单节假日值班矩阵页、1,536 页 24 职业 × 8 适配班制页与 210 对 × 8 语种班制两两对比矩阵。
+以下仓库全部公开、免账号，并各自写明适用范围。四个线上站点合计 **3,357,424 条 8 语种可索引 URL**（唯一规范 URL 1,736,867）；倒班站单独 **116,300 页**，含 107,102 条 SSR 排班 URL、2027 逐月可打印日历、1,128 个单节假日值班矩阵页、1,536 页 24 职业 × 8 适配班制页与 210 对 × 8 语种班制两两对比矩阵。
 
 | Repository | Version | What it provides |
 | --- | --- | --- |
@@ -275,7 +292,7 @@ All repositories are public, free to use without an account, and state their own
 | [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | `cif-calc`: Aalen-Johansen CIF, Gray (1988) test, cause-specific Cox and Fine-Gray IPCW subdistribution hazards; R `survival` / `cmprsk` parity to 3e-16–4e-16; 25/25 tests |
 | [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Rücker (2012) graph-theoretical NMA, multi-arm pseudoinverse down-weighting, league table, P-scores and node-splitting; R `netmeta 3.9.0` parity to 2.1e-17–8.9e-16; 50/50 tests |
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | This directory: free clinical research tools, OA journals, glossary, guides, checklists and MCP surface |
-| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | Global shift `.csv` / `.ics` templates, the 9,198-page 2027 calendar site, country indexes, career guides and 1,536 career × pattern pages |
+| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | Global shift `.csv` / `.ics` templates, the 116,300-page 2027 calendar site, country indexes, career guides and 1,536 career × pattern pages |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | Downloadable research project, submission and shift-rotation templates, cross-linked with both Awesome indexes |
 
 ---
