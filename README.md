@@ -11,7 +11,7 @@
 - English: [https://global.jikeyan.cn/en/tools/](https://global.jikeyan.cn/en/tools/)
 - 中文: [https://jikeyan.cn/](https://jikeyan.cn/)
 
-**In this release / 本次更新**: [MCP v1.9.0: 31 tools + 8 CC-BY-4.0 datasets](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录) · [7,500 verified OA medical journals](#6-7500-verified-open-access-medical-journals-directory--7500-本可核验-oa-医学期刊库) · [968-page 8-language biostatistics glossary](#120-term-8-language-biostatistics-glossary-968-pages--120-术语八语种生物统计术语库968-页) · [400 8-language biostatistics decision guides](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南) · [40 open-source ecosystem repositories](#73-open-source-repositories-in-this-ecosystem--本生态的-40-个开源仓库) · [618,956-page global shift calendar site](https://jipaiban.junshian.cn/calendars-2027/) · [30,956 MeSH terms](https://global.jikeyan.cn/en/mesh/) · [27,063 OA journals](https://global.jikeyan.cn/en/oa-directory/) · [1,000,000 open-access papers](https://global.jikeyan.cn/en/oa-papers/) · [public REST API](https://global.jikeyan.cn/api/v1/openapi.json)
+**In this release / 本次更新**: [MCP v2.1.0: 37 tools + 8 CC-BY-4.0 datasets](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录) · [7,500 verified OA medical journals](#6-7500-verified-open-access-medical-journals-directory--7500-本可核验-oa-医学期刊库) · [968-page 8-language biostatistics glossary](#120-term-8-language-biostatistics-glossary-968-pages--120-术语八语种生物统计术语库968-页) · [400 8-language biostatistics decision guides](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南) · [Global Research Workbench & free browser tools](#9-submission-planning--research-project-workbenches--投稿排期与科研进度管理) · [46 open-source ecosystem repositories](#73-open-source-repositories-in-this-ecosystem--本生态的-46-个开源仓库) · [618,956-page global shift calendar site](https://jipaiban.junshian.cn/calendars-2027/) · [30,956 MeSH terms](https://global.jikeyan.cn/en/mesh/) · [27,063 OA journals](https://global.jikeyan.cn/en/oa-directory/) · [1,000,000 open-access papers](https://global.jikeyan.cn/en/oa-papers/) · [public REST API](https://global.jikeyan.cn/api/v1/openapi.json)
 
 **Open data surfaces (2026-12-12) / 开放数据入口**: The four live sites now publish **24,697,728 indexable URLs across 4 domains and 8 languages** (**12,658,347** unique canonical URLs), up from 776 URLs at cold start (31,827×). New surfaces are the [30,956-term NLM MeSH database](https://global.jikeyan.cn/en/mesh/), the [27,063-title DOAJ + OpenAlex OA directory](https://global.jikeyan.cn/en/oa-directory/), the [1,000,000-paper open-access library](https://global.jikeyan.cn/en/oa-papers/), the zero-key [OpenAPI description](https://global.jikeyan.cn/api/v1/openapi.json) and the dynamic `.ics` engine at [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/).
 
@@ -212,7 +212,7 @@ Everything above is also exposed to AI agents as tools and JSON catalogs, so an 
 
 ### 7.1 Open-source MCP server (MIT)
 
-[**`jikeyan-research-mcp` v1.9.0**](https://github.com/871922384/jikeyan-research-mcp/releases/tag/v1.9.0) — MIT-licensed, no API key, no account, no telemetry, **31 tools and 8 CC-BY-4.0 datasets**, 189/189 tests. One-line start:
+[**`jikeyan-research-mcp` v2.1.0**](https://github.com/871922384/jikeyan-research-mcp/releases/tag/v2.1.0) — MIT-licensed, no API key, no account, no telemetry, **37 tools and 8 CC-BY-4.0 datasets**, 220/220 tests. Optional Academic BYOK lifts throughput from local environment variables without adding a required key. One-line start:
 
 ```bash
 npx -y github:871922384/jikeyan-research-mcp
@@ -251,6 +251,12 @@ npx -y github:871922384/jikeyan-research-mcp
 | `calculate_cluster_rct_icc` | Cluster-randomised trial ICC, design effect, intra-cluster correlation and cluster-adjusted power / sample size |
 | `run_interrupted_time_series` | Segmented interrupted time series with Durbin-Watson / Ljung-Box diagnostics, Newey-West HAC, AR(1) GLS and controlled ITS |
 | `run_nonparametric_clinical_test` | Mann-Whitney U, signed-rank, Kruskal-Wallis, Friedman and exact categorical tests with Hodges-Lehmann intervals and effect sizes |
+| `search_multi_source_literature` | One query across five public registries at once, with per-source counts and deduplicated records |
+| `read_oa_paper_fulltext_slice` | Page / section slices of lawful open-access full text from public sources, with source and licence shown |
+| `explore_citation_graph` | Forward and backward citation neighbourhoods from the OpenAlex graph for one DOI / PMID |
+| `verify_and_auto_cite` | Verify each reference against live registries and return journal-ready citations in the requested style |
+| `search_clinical_trials_gov` | ClinicalTrials.gov v2 study search by condition, intervention, phase and status |
+| `get_academic_byok_status` | Report whether optional Academic BYOK keys are present in the local environment, with per-provider throughput notes |
 
 The server ships **8 CC-BY-4.0 datasets** that can be downloaded and reused without the server: 128 bilingual SCI phrases, 49 biostatistics decision rules, 204 checklist items across 6 reporting guidelines, 21 shift-cycle templates, 7,500 OA journal records across 41 subjects, 141 public holidays for 12 countries, 120 glossary terms, and 8 study-protocol blueprints.
 
@@ -271,7 +277,7 @@ The server ships **8 CC-BY-4.0 datasets** that can be downloaded and reused with
 - **No auth, no rate-limit key, no vendor lock-in**: the catalogs are static JSON and the MCP server runs locally over stdio.
 - **Same facts as the human pages**: tool output is generated from the same datasets that back §3–§6, so an agent answer and the corresponding page cannot drift apart.
 
-### 7.3 Open-source repositories in this ecosystem / 本生态的 40 个开源仓库
+### 7.3 Open-source repositories in this ecosystem / 本生态的 46 个开源仓库
 
 All repositories are public, free to use without an account, and state their own scope. The four live sites now publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs); the shift site alone is **618,956 pages** across 40 countries, 21 shift cycles and 2026–2029, including 609,758 SSR shift URLs, 2027 monthly printable calendars, 1,128 single-holiday duty-matrix pages, 1,536 career × pattern pages (24 careers × 8 patterns × 8 languages) and 210 pairwise shift-pattern comparisons in 8 languages.
 
@@ -279,7 +285,7 @@ All repositories are public, free to use without an account, and state their own
 
 | Repository | Version | What it provides |
 | --- | --- | --- |
-| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.9.0` | 31 no-auth MCP tools and 8 CC-BY-4.0 datasets; 189/189 tests; `npx -y github:871922384/jikeyan-research-mcp` |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v2.1.0` | 37 no-auth MCP tools and 8 CC-BY-4.0 datasets, including multi-source literature search, open-access full-text slicing, the OpenAlex citation graph, reference verification and ClinicalTrials.gov v2; optional Academic BYOK; 220/220 tests; `npx -y github:871922384/jikeyan-research-mcp` |
 | [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.7.0` | 26 cross-platform agent skills, including meta-analysis, network meta-analysis, diagnostic accuracy, survival analysis, competing risks, prediction-model calibration, longitudinal LMM, dose-response, AFT, ITS/DiD, nonparametric exact tests, Table 1, Table 2 regression, RCT randomization, agreement/reliability, GRADE, Rubin's Rules and multiple testing; 33/33 tests + 1 live, 75 HTTP-200 endpoints; `npx skills add 871922384/jikeyan-agent-skills` |
 | [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 DOAJ + OpenAlex biomedical OA journals, 41 subjects, Python and R examples |
 | [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 publication-grade figure types: zero-dependency Python SVG CLI plus 12 R and 12 Python templates, synthetic data only |
@@ -316,10 +322,16 @@ All repositories are public, free to use without an account, and state their own
 | [`clinical-nonparametric-exact-tests-cli`](https://github.com/871922384/clinical-nonparametric-exact-tests-cli) | `v1.0.0` | `clinical-nonparam`: Mann-Whitney, signed-rank, Kruskal-Wallis, Friedman, exact categorical tests and Hodges-Lehmann intervals; R 4.6.1 parity to 2.7e-14; 361/361 tests |
 | [`clinical-bayesian-trial-design-cli`](https://github.com/871922384/clinical-bayesian-trial-design-cli) | `v1.0.0` | `clinical-bayes-trial`: Beta-Binomial posterior with HPD intervals, PPoS, Simon two-stage designs, BOIN and O'Hagan assurance; R 4.6.1 parity to Simon 3.6e-14 / BOIN 1.0e-15; 297/297 tests |
 | [`clinical-subgroup-interaction-forest-cli`](https://github.com/871922384/clinical-subgroup-interaction-forest-cli) | `v1.0.0` | `clinical-subgroup`: 2×2 subgroup effects with inverse-variance / Mantel-Haenszel / DerSimonian-Laird pooling, Cochran Q / Breslow-Day / Gail-Simon interaction tests, Bonferroni / Holm / BH adjusted p-values, arm × subgroup regression and deterministic forest-plot SVG; R 4.6.1 parity to 8.97e-13; 619/619 tests |
+| [`clinical-causal-mediation-analysis-cli`](https://github.com/871922384/clinical-causal-mediation-analysis-cli) | `v1.0.0` | `clinical-mediation`: Imai–Keele–Tingley ACME/ADE decomposition, Sobel / Aroian / Goodman tests, exposure-mediator interaction, Monte-Carlo inference, IKY sensitivity analysis and SVG output; R 4.6.1 parity within 9.1e-14; 352/352 tests |
+| [`jikeyan-scholar-workbench`](https://github.com/871922384/jikeyan-scholar-workbench) | `v1.0.0` | Local-first, zero-auth research workbench: multi-registry search, lawful open-access full-text reading, citation graph, reference verification and a local SQLite project store behind a no-CDN web desk; wheel + sdist; 295/295 offline tests |
+| [`dsh-jikeyan-scholar`](https://github.com/871922384/dsh-jikeyan-scholar) | `v1.0.0` | DeepSeek Harness native Cordis bundle plugin: 12 zero-auth tools for multi-source search, open-access full-text slicing, citation graph, citation verification, ClinicalTrials.gov v2, MeSH / OA journal catalogs and biostatistics; zero runtime dependencies; 79/79 tests |
+| [`jikeyan-plugin-codex`](https://github.com/871922384/jikeyan-plugin-codex) | `v1.0.0` | Multi-harness plugin for OpenAI Codex, Claude Code, OpenClaw, Cursor, Windsurf, VS Code / Cline and A2A runtimes: 8 workflow skills over the 37-tool MCP server and one dry-run installer per harness; 13/13 tests |
+| [`dify-plugin-jikeyan-scholar`](https://github.com/871922384/dify-plugin-jikeyan-scholar) | `v1.0.0` | Dify / Coze / Custom GPT plugin as a `.difypkg` plus OpenAPI 3.1 spec: 8 tools for multi-source search, legal open-access full text, citation graph, reference styles, ClinicalTrials.gov v2, sample size and meta-analysis; 181/181 tests |
+| [`jikeyan-ide-extensions`](https://github.com/871922384/jikeyan-ide-extensions) | `v1.0.0` | Extension and installer pack for VS Code, Open VSX, ByteDance Trae, Tencent WorkBuddy / CodeBuddy, Coder, Cursor, Windsurf, Cline, Roo, Kiro and Zed: brings the workbench and the 37-tool MCP server into each editor; 23/23 tests |
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | This directory: free clinical research tools, OA journals, glossary, guides, checklists and MCP surface |
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | Global shift `.csv` / `.ics` templates, the 618,956-page calendar site, country indexes, career guides and 1,536 career × pattern pages |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | Downloadable research project, submission and shift-rotation templates, cross-linked with both Awesome indexes |
-| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile hub: all 41 public repositories in one page, one-line install commands, the four live sites and the compliance boundary |
+| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile hub: all 47 public repositories in one page, one-line install commands, the four live sites and the compliance boundary |
 
 ---
 
@@ -341,6 +353,18 @@ All repositories are public, free to use without an account, and state their own
   - **Explicit Scope Boundary**: Not a patient-level CRF and not a medical device; does not collect patient names, admission numbers, diagnoses, or follow-up text. No official in-app paid chat, no subscription, and no payment. Users may optionally connect their own automation agent via an API key.
   - 中文说明：本地优先的临床科研项目进度工作台，免登录可用，个人笔记留在设备本机；明确**不是患者级 CRF**，不收集患者隐私或病例数据；无官方应用内付费聊天与订阅付费。
 - **[OSF (Open Science Framework)](https://osf.io/)** — Free, open platform for pre-registration, study materials, and reproducible analysis files. / 开源开放科学预注册与材料托管平台。
+
+### Free browser workbenches & calculators / 免费浏览器工作台与计算器
+
+These run entirely in the browser: no account, no upload to a server, and results stay on the local machine.
+
+- **[Global Research Workbench (EN)](https://global.jikeyan.cn/en/workbench/)** — Local-first research desk with optional Academic / LLM dual-BYOK: multi-source search, lawful open-access reading, citation graph, reference verification and a local project store. / 本地优先在线科研工作台，支持学术 / LLM 双 BYOK。
+- **[Screening Workbench (EN)](https://global.jikeyan.cn/en/tools/screening-workbench/)** — Title/abstract and full-text screening desk as a lightweight browser-local alternative to cloud review platforms; records never leave the browser. / 浏览器本地文献筛选工作台，记录不出本地。
+- **[CONSORT 2025 / STROBE Flow Builder (EN)](https://global.jikeyan.cn/en/tools/consort-flow-builder/)** — Participant-flow diagram builder with structured counts and clean export. / CONSORT 2025 / STROBE participants 流程图生成器。
+- **[Table 1 Generator (EN)](https://global.jikeyan.cn/en/tools/table1-generator/)** — Browser-local baseline table with SMD and missingness. / 浏览器本地基线表生成器。
+- **[RoB 2 Traffic Light (EN)](https://global.jikeyan.cn/en/tools/rob2-traffic-light/)** — Cochrane RoB 2 domain judgements rendered as a traffic-light plot. / Cochrane RoB 2 红绿灯图生成器。
+- **[Dose–Response / IC50 Fitter (EN)](https://global.jikeyan.cn/en/tools/dose-response-ic50/)** — 4PL/5PL and probit/logit curve fitting with EC/IC and ED50 intervals. / 剂量反应与 IC50 曲线拟合器。
+- **[Bland–Altman Agreement (EN)](https://global.jikeyan.cn/en/tools/bland-altman-agreement/)** — Agreement plot with limits of agreement and their confidence intervals. / Bland–Altman 一致性分析工具。
 
 ---
 
