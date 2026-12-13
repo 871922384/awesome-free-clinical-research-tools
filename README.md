@@ -11,11 +11,11 @@
 - English: [https://global.jikeyan.cn/en/tools/](https://global.jikeyan.cn/en/tools/)
 - 中文: [https://jikeyan.cn/](https://jikeyan.cn/)
 
-**In this release / 本次更新**: [MCP v1.7.0: 25 tools + 8 CC-BY-4.0 datasets](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录) · [7,500 verified OA medical journals](#6-7500-verified-open-access-medical-journals-directory--7500-本可核验-oa-医学期刊库) · [968-page 8-language biostatistics glossary](#120-term-8-language-biostatistics-glossary-968-pages--120-术语八语种生物统计术语库968-页) · [400 8-language biostatistics decision guides](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南) · [24 open-source ecosystem repositories](#73-open-source-repositories-in-this-ecosystem--本生态的-24-个开源仓库) · [116,300-page 2027 shift calendar site](https://jipaiban.junshian.cn/calendars-2027/) · [30,956 MeSH terms](https://global.jikeyan.cn/en/mesh/) · [27,063 OA journals](https://global.jikeyan.cn/en/oa-directory/) · [120,000 open-access papers](https://global.jikeyan.cn/en/oa-papers/) · [public REST API](https://global.jikeyan.cn/api/v1/openapi.json)
+**In this release / 本次更新**: [MCP v1.9.0: 31 tools + 8 CC-BY-4.0 datasets](#7-mcp-server--machine-readable-agent-catalogs--mcp-server-与机器可读-agent-目录) · [7,500 verified OA medical journals](#6-7500-verified-open-access-medical-journals-directory--7500-本可核验-oa-医学期刊库) · [968-page 8-language biostatistics glossary](#120-term-8-language-biostatistics-glossary-968-pages--120-术语八语种生物统计术语库968-页) · [400 8-language biostatistics decision guides](#4-400-8-language-biostatistics-decision-guides-r--python--spss--400-篇八语种生物统计实操指南) · [40 open-source ecosystem repositories](#73-open-source-repositories-in-this-ecosystem--本生态的-40-个开源仓库) · [618,956-page global shift calendar site](https://jipaiban.junshian.cn/calendars-2027/) · [30,956 MeSH terms](https://global.jikeyan.cn/en/mesh/) · [27,063 OA journals](https://global.jikeyan.cn/en/oa-directory/) · [1,000,000 open-access papers](https://global.jikeyan.cn/en/oa-papers/) · [public REST API](https://global.jikeyan.cn/api/v1/openapi.json)
 
-**Open data surfaces (2026-12-12) / 开放数据入口**: The four live sites now publish **3,357,424 indexable URLs across 8 languages** (**1,736,867** unique canonical URLs), up from 776 URLs at cold start (4,326×). New surfaces are the [30,956-term NLM MeSH database](https://global.jikeyan.cn/en/mesh/), the [27,063-title DOAJ + OpenAlex OA directory](https://global.jikeyan.cn/en/oa-directory/), the [120,000-paper CC0 open-access library](https://global.jikeyan.cn/en/oa-papers/), the zero-key [OpenAPI description](https://global.jikeyan.cn/api/v1/openapi.json) and the dynamic `.ics` engine at [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/).
+**Open data surfaces (2026-12-12) / 开放数据入口**: The four live sites now publish **24,697,728 indexable URLs across 4 domains and 8 languages** (**12,658,347** unique canonical URLs), up from 776 URLs at cold start (31,827×). New surfaces are the [30,956-term NLM MeSH database](https://global.jikeyan.cn/en/mesh/), the [27,063-title DOAJ + OpenAlex OA directory](https://global.jikeyan.cn/en/oa-directory/), the [1,000,000-paper open-access library](https://global.jikeyan.cn/en/oa-papers/), the zero-key [OpenAPI description](https://global.jikeyan.cn/api/v1/openapi.json) and the dynamic `.ics` engine at [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/).
 
-四个线上站点现共 **3,357,424 条 8 语种可索引 URL**（唯一规范 URL **1,736,867**），较冷启动 776 URL 扩容 **4,326 倍**；新增 30,956 条 NLM MeSH 检索词、27,063 本 OA 期刊目录、120,000 篇 CC0 开放获取文献、零鉴权 OpenAPI 与动态 `.ics` 引擎入口。
+四个线上站点现共 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL **12,658,347**），较冷启动 776 URL 扩容 **31,827 倍**；新增 30,956 条 NLM MeSH 检索词、27,063 本 OA 期刊目录、1,000,000 篇开放获取文献、零鉴权 OpenAPI 与动态 `.ics` 引擎入口。
 
 ### Official PyPI packages / 官方 PyPI 包（2026-12-12）
 
@@ -212,7 +212,7 @@ Everything above is also exposed to AI agents as tools and JSON catalogs, so an 
 
 ### 7.1 Open-source MCP server (MIT)
 
-[**`jikeyan-research-mcp` v1.7.0**](https://github.com/871922384/jikeyan-research-mcp/releases/tag/v1.7.0) — MIT-licensed, no API key, no account, no telemetry, **25 tools and 8 CC-BY-4.0 datasets**, 151/151 tests. One-line start:
+[**`jikeyan-research-mcp` v1.9.0**](https://github.com/871922384/jikeyan-research-mcp/releases/tag/v1.9.0) — MIT-licensed, no API key, no account, no telemetry, **31 tools and 8 CC-BY-4.0 datasets**, 189/189 tests. One-line start:
 
 ```bash
 npx -y github:871922384/jikeyan-research-mcp
@@ -235,13 +235,22 @@ npx -y github:871922384/jikeyan-research-mcp
 | `generate_clinical_table1` | Publication-ready Table 1 baseline summaries with SMD, missingness and Markdown / LaTeX booktabs output |
 | `evaluate_covariate_balance_psm` | Propensity-score balance diagnostics: per-covariate SMD, variance ratios, Kish ESS and weighted pre/post comparison |
 | `run_clinical_regression` | Publication-grade Table 2: OLS with VIF, logistic and Zou 2004 modified Poisson with HC0/HC1, crude vs adjusted estimates and a vector forest plot |
+| `run_meta_analysis` | OR / RR / RD / MD / SMD / HR pooling with fixed-effect, Mantel-Haenszel and DerSimonian-Laird random effects, Q / I² / τ² and forest/funnel data |
+| `evaluate_diagnostic_accuracy` | 2×2 accuracy with Clopper-Pearson / Wilson intervals, DeLong paired ROC, decision curve analysis and Brier calibration |
 | `generate_rct_randomization` | Simple, variable permuted-block, stratified and Pocock–Simon minimization allocation with SHA-256 audit manifests and CONSORT text |
+| `calculate_survival_km_logrank` | Kaplan-Meier with Greenwood log-log intervals, the log-rank family, Cox with Harrell's C-index and RMST / ΔRMST |
 | `evaluate_agreement_reliability` | Cohen / weighted / Fleiss κ, Gwet AC1, six ICC forms, Lin's CCC, Bland–Altman with LoA intervals and Cronbach α |
 | `grade_evidence_sof` | GRADE certainty rating and Summary of Findings: OR / RR / HR to absolute risk per 1,000, Altman NNT, OIS, five downgrade and three upgrade domains with footnotes |
-| `pool_missing_data` | Clinical missing-data audit, Rubin's Rules pooling with Barnard–Rubin degrees of freedom, FMI and tipping-point sensitivity analysis |
-| `adjust_multiple_testing` | Seven FWER/FDR corrections, Storey q-values and Lan-DeMets O'Brien-Fleming / Pocock / HSD group-sequential boundaries |
+| `pool_multiple_imputation_rubin` | Clinical missing-data audit, Rubin's Rules pooling with Barnard–Rubin degrees of freedom, FMI and tipping-point sensitivity analysis |
+| `adjust_multiple_testing_fdr` | Seven FWER/FDR corrections, Storey q-values and Lan-DeMets O'Brien-Fleming / Pocock / HSD group-sequential boundaries |
 | `analyze_competing_risks_cif` | Aalen-Johansen cumulative incidence per cause, Aalen influence-function SEs, log-log CIs, the Gray (1988) K-sample test, and the naive `1 − KM` over-estimate at landmarks |
 | `run_network_meta_analysis` | Rücker (2012) graph-theoretical NMA for two- and multi-arm trials: pseudoinverse down-weighting, common-effect and generalised DL random effects, all-pairs league table, P-scores and node-splitting |
+| `build_pubmed_clinical_query` | Balanced PubMed / Europe PMC / OpenAlex search strings for 10 study designs, with broad/narrow presets, PICO composition and a PRISMA-S record |
+| `generate_prisma_2020_flow` | PRISMA 2020 flow diagram with four conservation identities, SVG output and a 27-item bilingual checklist |
+| `evaluate_model_calibration` | Prediction-model validation: calibration-in-the-large and slope, Brier score, ICI / E50 / E90, Hosmer-Lemeshow, DeLong AUC, DCA and NRI / IDI |
+| `calculate_cluster_rct_icc` | Cluster-randomised trial ICC, design effect, intra-cluster correlation and cluster-adjusted power / sample size |
+| `run_interrupted_time_series` | Segmented interrupted time series with Durbin-Watson / Ljung-Box diagnostics, Newey-West HAC, AR(1) GLS and controlled ITS |
+| `run_nonparametric_clinical_test` | Mann-Whitney U, signed-rank, Kruskal-Wallis, Friedman and exact categorical tests with Hodges-Lehmann intervals and effect sizes |
 
 The server ships **8 CC-BY-4.0 datasets** that can be downloaded and reused without the server: 128 bilingual SCI phrases, 49 biostatistics decision rules, 204 checklist items across 6 reporting guidelines, 21 shift-cycle templates, 7,500 OA journal records across 41 subjects, 141 public holidays for 12 countries, 120 glossary terms, and 8 study-protocol blueprints.
 
@@ -262,16 +271,16 @@ The server ships **8 CC-BY-4.0 datasets** that can be downloaded and reused with
 - **No auth, no rate-limit key, no vendor lock-in**: the catalogs are static JSON and the MCP server runs locally over stdio.
 - **Same facts as the human pages**: tool output is generated from the same datasets that back §3–§6, so an agent answer and the corresponding page cannot drift apart.
 
-### 7.3 Open-source repositories in this ecosystem / 本生态的 24 个开源仓库
+### 7.3 Open-source repositories in this ecosystem / 本生态的 40 个开源仓库
 
-All repositories are public, free to use without an account, and state their own scope. The four live sites now publish **3,357,424 indexable URLs across 8 languages** (1,736,867 unique canonical URLs); the shift site alone is **116,300 pages**, including 107,102 SSR shift URLs, 2027 monthly printable calendars, 1,128 single-holiday duty-matrix pages, 1,536 career × pattern pages (24 careers × 8 patterns × 8 languages) and 210 pairwise shift-pattern comparisons in 8 languages.
+All repositories are public, free to use without an account, and state their own scope. The four live sites now publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs); the shift site alone is **618,956 pages** across 40 countries, 21 shift cycles and 2026–2029, including 609,758 SSR shift URLs, 2027 monthly printable calendars, 1,128 single-holiday duty-matrix pages, 1,536 career × pattern pages (24 careers × 8 patterns × 8 languages) and 210 pairwise shift-pattern comparisons in 8 languages.
 
-以下仓库全部公开、免账号，并各自写明适用范围。四个线上站点合计 **3,357,424 条 8 语种可索引 URL**（唯一规范 URL 1,736,867）；倒班站单独 **116,300 页**，含 107,102 条 SSR 排班 URL、2027 逐月可打印日历、1,128 个单节假日值班矩阵页、1,536 页 24 职业 × 8 适配班制页与 210 对 × 8 语种班制两两对比矩阵。
+以下仓库全部公开、免账号，并各自写明适用范围。四个线上站点合计 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL 12,658,347）；倒班站单独 **618,956 页**，覆盖 40 国、21 套班制与 2026–2029，含 609,758 条 SSR 排班 URL、2027 逐月可打印日历、1,128 个单节假日值班矩阵页、1,536 页 24 职业 × 8 适配班制页与 210 对 × 8 语种班制两两对比矩阵。
 
 | Repository | Version | What it provides |
 | --- | --- | --- |
-| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.7.0` | 25 no-auth MCP tools and 8 CC-BY-4.0 datasets; 151/151 tests; `npx -y github:871922384/jikeyan-research-mcp` |
-| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.5.0` | 17 cross-platform agent skills, including meta-analysis, network meta-analysis, diagnostic accuracy, survival analysis, competing risks, Table 1, Table 2 regression, RCT randomization, agreement/reliability, GRADE, Rubin's Rules and multiple testing; 34/34 tests, 66 HTTP-200 endpoints; `npx skills add 871922384/jikeyan-agent-skills` |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.9.0` | 31 no-auth MCP tools and 8 CC-BY-4.0 datasets; 189/189 tests; `npx -y github:871922384/jikeyan-research-mcp` |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.7.0` | 26 cross-platform agent skills, including meta-analysis, network meta-analysis, diagnostic accuracy, survival analysis, competing risks, prediction-model calibration, longitudinal LMM, dose-response, AFT, ITS/DiD, nonparametric exact tests, Table 1, Table 2 regression, RCT randomization, agreement/reliability, GRADE, Rubin's Rules and multiple testing; 33/33 tests + 1 live, 75 HTTP-200 endpoints; `npx skills add 871922384/jikeyan-agent-skills` |
 | [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 DOAJ + OpenAlex biomedical OA journals, 41 subjects, Python and R examples |
 | [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 publication-grade figure types: zero-dependency Python SVG CLI plus 12 R and 12 Python templates, synthetic data only |
 | [`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator) | `v1.0.0` | 15 clinical sample-size and power formulas; zero-dependency Python package, CLI and R reference |
@@ -291,9 +300,26 @@ All repositories are public, free to use without an account, and state their own
 | [`clinical-multiple-testing-fdr-cli`](https://github.com/871922384/clinical-multiple-testing-fdr-cli) | `v1.0.0` | Seven FWER/FDR methods, Storey q-values and Lan-DeMets O'Brien-Fleming / Pocock / HSD group-sequential boundaries; 59/59 tests, bit-identical to R `p.adjust` and checked against `mvtnorm` |
 | [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | `cif-calc`: Aalen-Johansen CIF, Gray (1988) test, cause-specific Cox and Fine-Gray IPCW subdistribution hazards; R `survival` / `cmprsk` parity to 3e-16–4e-16; 25/25 tests |
 | [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Rücker (2012) graph-theoretical NMA, multi-arm pseudoinverse down-weighting, league table, P-scores and node-splitting; R `netmeta 3.9.0` parity to 2.1e-17–8.9e-16; 50/50 tests |
+| [`jikeyan-open-api-sdk`](https://github.com/871922384/jikeyan-open-api-sdk) | `v1.2.0` | Zero-dependency Python and Node/TypeScript SDK plus CLI for the public REST API: 10 endpoints, eight-language MeSH × design links for all 10 designs, OA journal checklist / submission-kit and shift comparison links |
+| [`clinical-study-protocol-generator-cli`](https://github.com/871922384/clinical-study-protocol-generator-cli) | `v1.1.0` | `clinical-protocol`: scaffolds all 10 study designs in Chinese or English and Markdown / JSON / LaTeX, with CONSORT / SPIRIT / PRISMA / STROBE / STARD / TRIPOD / CARE checklist maps; 60/60 tests |
+| [`pubmed-mesh-clinical-queries-cli`](https://github.com/871922384/pubmed-mesh-clinical-queries-cli) | `v1.0.0` | `pubmed-query`: balanced PubMed / Europe PMC / OpenAlex searches for 10 designs, broad/narrow presets, PICO composition, static validation and a PRISMA-S record; 103/103 tests |
+| [`medical-systematic-review-prisma-cli`](https://github.com/871922384/medical-systematic-review-prisma-cli) | `v1.0.0` | `prisma-review`: PRISMA 2020 SVG flow diagram with four conservation identities, RIS / BibTeX / CSV three-level de-duplication, Cochrane RoB 2 traffic-light and summary plots; 141/141 tests |
+| [`clinical-biostatistics-r-templates`](https://github.com/871922384/clinical-biostatistics-r-templates) | `v1.0.0` | 16 independent R 4.x clinical-biostatistics scripts with synthetic datasets, a base-R verification suite and Quarto/Markdown templates; 71/71 tests |
+| [`clinical-research-latex-templates`](https://github.com/871922384/clinical-research-latex-templates) | `v1.0.0` | Eight journal-neutral LaTeX templates (RCT/CONSORT, STROBE, PRISMA 2020, STARD, TRIPOD, CARE, SPIRIT, cover letter + response), all compiling with `pdflatex`; 43/43 tests |
+| [`clinical-epidemiology-calculators-cli`](https://github.com/871922384/clinical-epidemiology-calculators-cli) | `v1.0.0` | `clinical-epi`: stratified Mantel-Haenszel OR/RR, CMH and Breslow-Day, direct ASR / indirect SMR, person-time incidence, PAF, McNemar and R0; R 4.6.1 parity to 9.9e-14; 136/136 tests |
+| [`clinical-pharmacokinetics-nca-cli`](https://github.com/871922384/clinical-pharmacokinetics-nca-cli) | `v1.0.0` | `clinical-pk`: non-compartmental analysis, bioequivalence TOST 90% CI, one-compartment IV bolus / oral Bateman models and a dual-panel linear + semi-log SVG; 189/189 tests |
+| [`clinical-prediction-model-calibration-cli`](https://github.com/871922384/clinical-prediction-model-calibration-cli) | `v1.0.0` | `clinical-predcal`: calibration-in-the-large and slope, Brier score, ICI / E50 / E90, Hosmer-Lemeshow, DeLong AUC, DCA and continuous / categorical NRI / IDI; 313/313 tests |
+| [`clinical-longitudinal-lmm-cli`](https://github.com/871922384/clinical-longitudinal-lmm-cli) | `v1.0.0` | `clinical-lmm`: REML/ML linear mixed models, ICC and design effect, repeated-measures ANOVA with GG/HF epsilon, cluster-trial power and an SVG trajectory plot; 295/295 tests |
+| [`clinical-dose-response-curves-cli`](https://github.com/871922384/clinical-dose-response-curves-cli) | `v1.0.0` | `clinical-dr`: 4PL/5PL Hill curves, quantal probit/logit ED50, Michaelis-Menten kinetics and Bliss/HSA/Loewe synergy with semi-log and heatmap SVG; 251/251 tests |
+| [`clinical-parametric-survival-aft-cli`](https://github.com/871922384/clinical-parametric-survival-aft-cli) | `v1.0.0` | `clinical-aft`: Weibull / exponential / log-normal / log-logistic / Gompertz MLE, AFT regression, AIC/AICc/BIC, landmark survival and RMST; 409/409 tests |
+| [`clinical-quasi-experimental-its-did-cli`](https://github.com/871922384/clinical-quasi-experimental-its-did-cli) | `v1.0.0` | `clinical-its-did`: segmented ITS with Durbin-Watson / Ljung-Box diagnostics, Newey-West HAC, AR(1) GLS, controlled ITS and TWFE difference-in-differences; 312/312 tests |
+| [`clinical-nonparametric-exact-tests-cli`](https://github.com/871922384/clinical-nonparametric-exact-tests-cli) | `v1.0.0` | `clinical-nonparam`: Mann-Whitney, signed-rank, Kruskal-Wallis, Friedman, exact categorical tests and Hodges-Lehmann intervals; R 4.6.1 parity to 2.7e-14; 361/361 tests |
+| [`clinical-bayesian-trial-design-cli`](https://github.com/871922384/clinical-bayesian-trial-design-cli) | `v1.0.0` | `clinical-bayes-trial`: Beta-Binomial posterior with HPD intervals, PPoS, Simon two-stage designs, BOIN and O'Hagan assurance; R 4.6.1 parity to Simon 3.6e-14 / BOIN 1.0e-15; 297/297 tests |
+| [`clinical-subgroup-interaction-forest-cli`](https://github.com/871922384/clinical-subgroup-interaction-forest-cli) | `v1.0.0` | `clinical-subgroup`: 2×2 subgroup effects with inverse-variance / Mantel-Haenszel / DerSimonian-Laird pooling, Cochran Q / Breslow-Day / Gail-Simon interaction tests, Bonferroni / Holm / BH adjusted p-values, arm × subgroup regression and deterministic forest-plot SVG; R 4.6.1 parity to 8.97e-13; 619/619 tests |
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | This directory: free clinical research tools, OA journals, glossary, guides, checklists and MCP surface |
-| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | Global shift `.csv` / `.ics` templates, the 116,300-page 2027 calendar site, country indexes, career guides and 1,536 career × pattern pages |
+| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | Global shift `.csv` / `.ics` templates, the 618,956-page calendar site, country indexes, career guides and 1,536 career × pattern pages |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | Downloadable research project, submission and shift-rotation templates, cross-linked with both Awesome indexes |
+| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile hub: all 41 public repositories in one page, one-line install commands, the four live sites and the compliance boundary |
 
 ---
 
