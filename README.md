@@ -96,6 +96,8 @@ Tools for screening, flow diagram generation, protocol registration, risk-of-bia
 - **[ClinicalTrials.gov](https://clinicaltrials.gov/) / [ChiCTR](https://www.chictr.org.cn/)** — Public clinical trial registries for protocol registration and outcome verification. / 临床试验公开注册平台。
 - **[R `pwr` & `epiR`](https://cran.r-project.org/)** — Reproducible command-line statistical power and epidemiology calculations in R. / 可复现的 R 语言样本量与流行病学计算包。
 - **[`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator)** — Open-source, zero-dependency Python package and CLI covering 15 classic clinical sample-size and power formulas, with an R reference implementation. / 开源零依赖 Python 包与 CLI，覆盖 15 个经典临床样本量与效能公式，附 R 对照实现。
+- **[Alcovra SAS V5 .xpt & CDISC Dataset-JSON Viewer](https://www.alcovra.com/tools/dataset-inspector)** — Free, no-login, 100% client-side zero-upload browser viewer for decoding binary SAS V5 `.xpt` (including IBM S/360 floats) and CDISC Dataset-JSON v1.0/v1.1 files locally without uploading trial data. / 免费免登录、100% 浏览器本地零上传的 SAS V5 `.xpt` 与 CDISC Dataset-JSON 查看器。
+- **[SAS V5 .xpt FDA Compliance Linter](https://www.alcovra.com/tools/xpt-compliance-linter)** — Free, no-login, 100% client-side zero-upload browser validator checking FDA Study Data Technical Conformance Guide limits (8-byte names, 40-byte labels, 200-byte character values) on `.xpt` and Dataset-JSON files. / 免费免登录、100% 浏览器本地零上传的 FDA `.xpt` 与 Dataset-JSON 合规校验工具。
 
 ### Biostatistics Method Selection & Reporting Guides (36 EN + 36 中文) / 生物统计方法选型与报告规范库
 
